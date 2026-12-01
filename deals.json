@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 10:30 (UTC+8)",
+ "updated": "2026-12-01 13:40 (UTC+8)",
  "items": [
   {
    "cat": "VPS",
@@ -11,7 +11,8 @@
    "region": "美国多机房可选（以下单页为准），普通线路",
    "ends": "",
    "url": "https://my.racknerd.com/aff.php?aff=4338&pid=968",
-   "note": "续费同价；在LET活动帖回复订单号可申请流量翻倍到6T"
+   "note": "续费同价；在LET活动帖回复订单号可申请流量翻倍到6T",
+   "verified": "2026-12-01"
   },
   {
    "cat": "VPS",
@@ -23,7 +24,8 @@
    "region": "美国多机房可选（以下单页为准），普通线路",
    "ends": "",
    "url": "https://my.racknerd.com/aff.php?aff=4338&pid=969",
-   "note": "2.5G内存跑面板+Docker更从容，终身同价续费"
+   "note": "2.5G内存跑面板+Docker更从容，终身同价续费",
+   "verified": "2026-12-01"
   },
   {
    "cat": "VPS",
@@ -35,7 +37,8 @@
    "region": "美国多机房可选（以下单页为准），普通线路",
    "ends": "",
    "url": "https://my.racknerd.com/aff.php?aff=4338&pid=970",
-   "note": "官方标“Most popular”，4核4G年付不到50刀"
+   "note": "官方标“Most popular”，4核4G年付不到50刀",
+   "verified": "2026-12-01"
   },
   {
    "cat": "VPS",
@@ -47,7 +50,8 @@
    "region": "美国多机房可选（以下单页为准），普通线路",
    "ends": "",
    "url": "https://my.racknerd.com/aff.php?aff=4338&pid=971",
-   "note": "6核6G年付75刀，终身同价续费"
+   "note": "6核6G年付75刀，终身同价续费",
+   "verified": "2026-12-01"
   },
   {
    "cat": "VPS",
@@ -59,7 +63,8 @@
    "region": "美国多机房可选（以下单页为准），普通线路",
    "ends": "",
    "url": "https://my.racknerd.com/aff.php?aff=4338&pid=972",
-   "note": "8G内存140G硬盘，跑多容器/小型数据库够用，续费同价"
+   "note": "8G内存140G硬盘，跑多容器/小型数据库够用，续费同价",
+   "verified": "2026-12-01"
   },
   {
    "cat": "VPS",
@@ -71,7 +76,8 @@
    "region": "香港，Tier 1 国际线路（无大陆优化）",
    "ends": "",
    "url": "https://www.dmit.io/aff.php?aff=31213&a=add&pid=197",
-   "note": "DMIT 香港最低年付款，库存时有时无"
+   "note": "DMIT 香港最低年付款，库存时有时无",
+   "verified": "2026-12-01"
   },
   {
    "cat": "VPS",
@@ -83,7 +89,8 @@
    "region": "香港，Tier 1 国际线路（无大陆优化）",
    "ends": "",
    "url": "https://www.dmit.io/aff.php?aff=31213&a=add&pid=198",
-   "note": "可月付试水"
+   "note": "可月付试水",
+   "verified": "2026-12-01"
   },
   {
    "cat": "VPS",
@@ -95,7 +102,8 @@
    "region": "美国洛杉矶，Tier 1 国际线路（无大陆优化）",
    "ends": "",
    "url": "https://www.dmit.io/aff.php?aff=31213&a=add&pid=270",
-   "note": "DMIT 美国最低年付款，库存时有时无"
+   "note": "DMIT 美国最低年付款，库存时有时无",
+   "verified": "2026-12-01"
   },
   {
    "cat": "VPS",
@@ -107,7 +115,8 @@
    "region": "香港，三网 CN2 GIA（Premium）",
    "ends": "",
    "url": "https://www.dmit.io/aff.php?aff=31213&a=add&pid=265",
-   "note": "高端回国线路，适合对晚高峰要求高的用户"
+   "note": "高端回国线路，适合对晚高峰要求高的用户",
+   "verified": "2026-12-01"
   },
   {
    "cat": "VPS",
@@ -119,7 +128,8 @@
    "region": "香港，移动 CMIN2（Eyeball）",
    "ends": "",
    "url": "https://www.dmit.io/aff.php?aff=31213&a=add&pid=210",
-   "note": "同价流量比 Pro 多"
+   "note": "同价流量比 Pro 多",
+   "verified": "2026-12-01"
   },
   {
    "cat": "VPS",
@@ -131,7 +141,8 @@
    "region": "美国洛杉矶 DC99，三网回程 CN2 GIA（直连中国优化），不可迁移机房",
    "ends": "",
    "url": "https://bwh81.net/aff.php?aff=42297&pid=152",
-   "note": "限量版，下单需邀请码；GFW 封 IP 30 天内也可退款；搬瓦工今年黑五无折扣，这款是目前最便宜的 CN2 GIA"
+   "note": "限量版，下单需邀请码；GFW 封 IP 30 天内也可退款；搬瓦工今年黑五无折扣，这款是目前最便宜的 CN2 GIA",
+   "verified": "2026-12-01"
   },
   {
    "cat": "VPS",
@@ -143,7 +154,8 @@
    "region": "美国洛杉矶，普通线路，1 IPv4+3 IPv6",
    "ends": "",
    "url": "https://app.cloudcone.com/vps/528/create?token=ccturns9-stor-vps-1&ref=14968",
-   "note": "官网标Lifetime Recurring续费同价，大盘适合备份（SSD缓存盘非纯SSD）；预热码PREBF26已于11/20截止"
+   "note": "官网标Lifetime Recurring续费同价，大盘适合备份（SSD缓存盘非纯SSD）；预热码PREBF26已于11/20截止",
+   "verified": "2026-12-01"
   },
   {
    "cat": "VPS",
@@ -155,7 +167,8 @@
    "region": "美国洛杉矶，普通线路，1 IPv4+3 IPv6",
    "ends": "",
    "url": "https://app.cloudcone.com/vps/529/create?token=ccturns9-stor-vps-2&ref=14968",
-   "note": "110G大盘+7T流量，续费同价，做网盘/备份性价比高"
+   "note": "110G大盘+7T流量，续费同价，做网盘/备份性价比高",
+   "verified": "2026-12-01"
   },
   {
    "cat": "VPS",
@@ -167,7 +180,8 @@
    "region": "美国，联通AS4837去回程双向优化，谷歌防送中，机房IP",
    "ends": "",
    "url": "https://666clouds.com/aff.php?aff=3161&pid=232",
-   "note": "四档可选（¥50–400/月）；year30off 年付循环7折"
+   "note": "四档可选（¥50–400/月）；year30off 年付循环7折",
+   "verified": "2026-12-01"
   },
   {
    "cat": "VPS",
@@ -179,7 +193,8 @@
    "region": "美西，联通9929优化，双ISP原生IP",
    "ends": "",
    "url": "https://666clouds.com/aff.php?aff=3161&pid=187",
-   "note": "官方标注新手首选，适合 TikTok/ChatGPT；year30off 年付循环7折"
+   "note": "官方标注新手首选，适合 TikTok/ChatGPT；year30off 年付循环7折",
+   "verified": "2026-12-01"
   },
   {
    "cat": "VPS",
@@ -191,7 +206,8 @@
    "region": "美西，NTT 线路，双ISP原生IP（全新IP段）",
    "ends": "",
    "url": "https://666clouds.com/aff.php?aff=3161&pid=191",
-   "note": "库存不限，四档可选（¥50–320/月）；测试IP 216.167.52.254；year30off 年付循环7折"
+   "note": "库存不限，四档可选（¥50–320/月）；测试IP 216.167.52.254；year30off 年付循环7折",
+   "verified": "2026-12-01"
   },
   {
    "cat": "VPS",
@@ -203,7 +219,8 @@
    "region": "全球 32+ 机房（含东京、新加坡、洛杉矶）",
    "ends": "",
    "url": "https://www.vultr.com/?ref=7433006",
-   "note": "走本链接注册的新用户送 $300 试用额度（有效期以官方页为准），适合短期测试线路和机房"
+   "note": "走本链接注册的新用户送 $300 试用额度（有效期以官方页为准），适合短期测试线路和机房",
+   "verified": "2026-12-01"
   },
   {
    "cat": "VPS",
@@ -215,7 +232,8 @@
    "region": "全球多机房（含新加坡、旧金山、法兰克福）",
    "ends": "",
    "url": "https://m.do.co/c/36436c456837",
-   "note": "走推荐链接注册的新用户可领试用额度，额度与有效期以官方页为准"
+   "note": "走推荐链接注册的新用户可领试用额度，额度与有效期以官方页为准",
+   "verified": "2026-12-01"
   },
   {
    "cat": "VPS",
@@ -227,7 +245,8 @@
    "region": "美国，普通线路",
    "ends": "2026-12-06 23:59 CT",
    "url": "https://cometvps.com/black-friday",
-   "note": "LET 活动帖确认；LET 会员可申请流量翻倍"
+   "note": "LET 活动帖确认；LET 会员可申请流量翻倍",
+   "verified": "2026-12-01"
   },
   {
    "cat": "VPS",
@@ -239,7 +258,8 @@
    "region": "美国，普通线路",
    "ends": "2026-12-06 23:59 CT",
    "url": "https://cometvps.com/black-friday",
-   "note": "LET 活动帖确认；4G 内存年付不到 40 刀"
+   "note": "LET 活动帖确认；4G 内存年付不到 40 刀",
+   "verified": "2026-12-01"
   },
   {
    "cat": "VPS",
@@ -251,7 +271,8 @@
    "region": "下单时选机房（达拉斯/洛杉矶/东京/新加坡/伦敦/阿姆斯特丹等，以下单页库存为准），1 IPv4+5 IPv6",
    "ends": "",
    "url": "https://my.hostus.us/store/2026-black-friday-end-of-year-specials",
-   "note": "老牌商家，亚太机房可选，NVMe+1Gbps，支持支付宝"
+   "note": "老牌商家，亚太机房可选，NVMe+1Gbps，支持支付宝",
+   "verified": "2026-12-01"
   },
   {
    "cat": "VPS",
@@ -263,7 +284,8 @@
    "region": "下单时选机房（含东京/新加坡等亚太节点，以下单页为准），1 IPv4+5 IPv6",
    "ends": "",
    "url": "https://my.hostus.us/store/2026-black-friday-end-of-year-specials",
-   "note": "2G及以上可装Windows，Breeze面板带图形防火墙"
+   "note": "2G及以上可装Windows，Breeze面板带图形防火墙",
+   "verified": "2026-12-01"
   },
   {
    "cat": "VPS",
@@ -275,7 +297,8 @@
    "region": "英国伦敦，1 IPv4+1 IPv6",
    "ends": "",
    "url": "https://my.hostus.us/store/2026-black-friday-end-of-year-specials",
-   "note": "300G存储小鸡年付35刀，适合欧洲异地备份"
+   "note": "300G存储小鸡年付35刀，适合欧洲异地备份",
+   "verified": "2026-12-01"
   },
   {
    "cat": "VPS",
@@ -287,7 +310,8 @@
    "region": "德国法兰克福，联通9929回程（China Optimised）",
    "ends": "",
    "url": "https://clients.zgovps.com/index.php?/cart/special-offer/",
-   "note": "欧洲9929优化线路入门价，特价页注明不退款"
+   "note": "欧洲9929优化线路入门价，特价页注明不退款",
+   "verified": "2026-12-01"
   },
   {
    "cat": "VPS",
@@ -299,7 +323,8 @@
    "region": "美国洛杉矶，电信CN2 GIA/联通9929/移动CMIN2三网优化",
    "ends": "",
    "url": "https://clients.zgovps.com/index.php?/cart/special-offer/",
-   "note": "三网精品线路年付58刀，带宽共享Fair Use，不适合跑大流量"
+   "note": "三网精品线路年付58刀，带宽共享Fair Use，不适合跑大流量",
+   "verified": "2026-12-01"
   },
   {
    "cat": "VPS",
@@ -311,7 +336,8 @@
    "region": "美国纽约州水牛城（Buffalo），普通线路",
    "ends": "",
    "url": "https://billing.dedirock.com/index.php/store/the-dedirock-high-ram-vps/dedirock-high-ram-vps-core",
-   "note": "8G内存年付25刀，官方回复续费同价；HDD+单核，只适合吃内存的缓存类服务"
+   "note": "8G内存年付25刀，官方回复续费同价；HDD+单核，只适合吃内存的缓存类服务",
+   "verified": "2026-12-01"
   },
   {
    "cat": "VPS",
@@ -323,7 +349,8 @@
    "region": "美国洛杉矶，三网优化（电信CN2 GIA/联通9929/移动CMIN2）",
    "ends": "",
    "url": "https://cstserver.com/",
-   "note": "三网精品线路折后月付3刀出头；网友反馈口子约30Mbps、IP被墙不可换，适合轻量自用"
+   "note": "三网精品线路折后月付3刀出头；网友反馈口子约30Mbps、IP被墙不可换，适合轻量自用",
+   "verified": "2026-12-01"
   },
   {
    "cat": "VPS",
@@ -335,7 +362,8 @@
    "region": "荷兰阿姆斯特丹 / 加拿大蒙特利尔",
    "ends": "2026-12-06",
    "url": "https://servury.com/servers/",
-   "note": "免KYC匿名VPS，内存与硬盘全加密（SEV-SNP+LUKS2）；折扣仅首期，续费原价"
+   "note": "免KYC匿名VPS，内存与硬盘全加密（SEV-SNP+LUKS2）；折扣仅首期，续费原价",
+   "verified": "2026-12-01"
   },
   {
    "cat": "eSIM",
@@ -348,7 +376,8 @@
    "ends": "长期",
    "url": "https://saily.onelink.me/5Txv/WORKER5688",
    "note": "NordVPN 母公司出品。注册时填邀请码 WORKER5688 或走本页链接，首单减 $5（Ultra 减 $10），美国号码年付 US$11.88 减完约 US$6.88 首年；号码需在 App 内实名认证，部分 App 可能识别为 VoIP。黑五码与邀请优惠能否叠加以结账页为准。",
-   "ref": "WORKER5688"
+   "ref": "WORKER5688",
+   "verified": "2026-12-01"
   },
   {
    "cat": "eSIM",
@@ -360,7 +389,8 @@
    "region": "全球 200+ 国家/地区",
    "ends": "长期",
    "url": "https://app.goroamless.com/OOq0?c=Default%20In-App%20Invite&af_referrer_uid=1795828903225-9973391&af_channel=mobile_share&deep_link_sub1=ESIMERKS7&af_siteid=6463200713&deep_link_value=useCode&af_referrer_customer_id=NXxnRg3XAM&pid=af_app_invites",
-   "note": "下载 Roamless App，填邀请码 ESIMERKS7 后往钱包充值即得 US$10 赠金"
+   "note": "下载 Roamless App，填邀请码 ESIMERKS7 后往钱包充值即得 US$10 赠金",
+   "verified": "2026-12-01"
   },
   {
    "cat": "eSIM",
@@ -372,7 +402,8 @@
    "region": "全球 200+ 国家/地区",
    "ends": "长期",
    "url": "https://apps.bnesim.com/?esim_app=1",
-   "note": "下载 BNESIM App，结账时填码 XI4CHVCZ 减 €3"
+   "note": "下载 BNESIM App，结账时填码 XI4CHVCZ 减 €3",
+   "verified": "2026-12-01"
   },
   {
    "cat": "eSIM",
@@ -384,7 +415,8 @@
    "region": "全球",
    "ends": "长期",
    "url": "https://redteago.com/",
-   "note": "注册时填邀请码 SAYK0011，或结账时使用，得 US$3 余额"
+   "note": "注册时填邀请码 SAYK0011，或结账时使用，得 US$3 余额",
+   "verified": "2026-12-01"
   },
   {
    "cat": "eSIM",
@@ -396,7 +428,8 @@
    "region": "200+ 目的地（日本、美国、欧洲、韩国、英国等）",
    "ends": "2026-12-03",
    "url": "https://cellulardata.ubigi.com/best-esim-plan-for-black-friday/",
-   "note": "NTT 旗下，热点不限；仅限一次性无限套餐，月付/年付和固定流量不打折；老用户在 App 充值也能用"
+   "note": "NTT 旗下，热点不限；仅限一次性无限套餐，月付/年付和固定流量不打折；老用户在 App 充值也能用",
+   "verified": "2026-12-01"
   },
   {
    "cat": "eSIM",
@@ -408,7 +441,8 @@
    "region": "200+ 国家",
    "ends": "",
    "url": "https://blog.yesim.tech/esim-black-friday/",
-   "note": "瑞士品牌，一张卡全球通用；官方博文部分段落仍写 2025，结账前确认码有效；同页另有新客 9 折码 blackfridaycode10"
+   "note": "瑞士品牌，一张卡全球通用；官方博文部分段落仍写 2025，结账前确认码有效；同页另有新客 9 折码 blackfridaycode10",
+   "verified": "2026-12-01"
   },
   {
    "cat": "eSIM",
@@ -420,7 +454,8 @@
    "region": "200+ 目的地",
    "ends": "未注明",
    "url": "https://yatelo.com/blog/black-friday-travel-deals-why-it-s-the-best-time-to-go-digital-with-yatelo-e-sim",
-   "note": "底价本来就低（例如西班牙 5GB/30天约 US$2.99），再打 75 折，性价比高"
+   "note": "底价本来就低（例如西班牙 5GB/30天约 US$2.99），再打 75 折，性价比高",
+   "verified": "2026-12-01"
   },
   {
    "cat": "eSIM",
@@ -432,7 +467,8 @@
    "region": "美国（T-Mobile 网络）",
    "ends": "未注明（限时新客优惠）",
    "url": "https://www.mintmobile.com/deals/",
-   "note": "新客限定，需预付；保号和收美国验证码的低成本选择"
+   "note": "新客限定，需预付；保号和收美国验证码的低成本选择",
+   "verified": "2026-12-01"
   },
   {
    "cat": "eSIM",
@@ -444,7 +480,8 @@
    "region": "美国（T-Mobile 网络）",
    "ends": "未注明",
    "url": "https://www.ultramobile.com/",
-   "note": "含中国在内 90+ 国家免费国际通话、有中文客服，适合长期持有美国号码"
+   "note": "含中国在内 90+ 国家免费国际通话、有中文客服，适合长期持有美国号码",
+   "verified": "2026-12-01"
   },
   {
    "cat": "域名建站",
@@ -456,7 +493,8 @@
    "region": "",
    "ends": "2026-12-04 23:59 ET",
    "url": "https://www.namecheap.com/domain-web-hosting-ssl-deals/black-friday/",
-   "note": "同一个码还可以买 .xyz US$1.28、.shop US$0.48、.co US$3.48；续费按原价"
+   "note": "同一个码还可以买 .xyz US$1.28、.shop US$0.48、.co US$3.48；续费按原价",
+   "verified": "2026-12-01"
   },
   {
    "cat": "域名建站",
@@ -468,7 +506,8 @@
    "region": "",
    "ends": "2026-12-04 23:59 ET",
    "url": "https://www.namecheap.com/domain-web-hosting-ssl-deals/black-friday/",
-   "note": "转入时自动续费 1 年，相当于续费打折；.org 转入 US$11.48"
+   "note": "转入时自动续费 1 年，相当于续费打折；.org 转入 US$11.48",
+   "verified": "2026-12-01"
   },
   {
    "cat": "域名建站",
@@ -480,7 +519,8 @@
    "region": "美国/亚洲/欧洲/英国机房",
    "ends": "2026-12-04 23:59 ET",
    "url": "https://www.namecheap.com/domain-web-hosting-ssl-deals/black-friday/",
-   "note": "首年 78% off；同一活动的 VPS Pulsar（2核2G）用码 THEGAMESVPS26，US$5.41/月"
+   "note": "首年 78% off；同一活动的 VPS Pulsar（2核2G）用码 THEGAMESVPS26，US$5.41/月",
+   "verified": "2026-12-01"
   },
   {
    "cat": "域名建站",
@@ -492,7 +532,8 @@
    "region": "",
    "ends": "约 2026-12-04（第三方报道）",
    "url": "https://www.spaceship.com/promos",
-   "note": "Namecheap 旗下，续费约 US$10.38，长期持有也划算，支持支付宝；同页 .net 码 NET19 US$4.78"
+   "note": "Namecheap 旗下，续费约 US$10.38，长期持有也划算，支持支付宝；同页 .net 码 NET19 US$4.78",
+   "verified": "2026-12-01"
   },
   {
    "cat": "域名建站",
@@ -504,7 +545,8 @@
    "region": "",
    "ends": ".xyz 12/02 23:59 UTC；.co 12/05 16:00 UTC；.me 12/03 23:59 UTC",
    "url": "https://www.dynadot.com/black-friday-sale",
-   "note": "免码，各后缀活动时间不同，.co 和 .me 黑五当天（11/27）才开始"
+   "note": "免码，各后缀活动时间不同，.co 和 .me 黑五当天（11/27）才开始",
+   "verified": "2026-12-01"
   },
   {
    "cat": "域名建站",
@@ -516,7 +558,8 @@
    "region": "",
    "ends": "2026-12-04 23:59 UTC",
    "url": "https://porkbun.com/event/blackfriday",
-   "note": "免码，送免费 WHOIS 隐私和 SSL；.com 不打折，仍是平价 US$11.81"
+   "note": "免码，送免费 WHOIS 隐私和 SSL；.com 不打折，仍是平价 US$11.81",
+   "verified": "2026-12-01"
   },
   {
    "cat": "域名建站",
@@ -528,7 +571,158 @@
    "region": "",
    "ends": "2026-12-14",
    "url": "https://www.hostinger.com/black-friday-domain-deals",
-   "note": "首年近乎免费，但第 2、3 年按 US$19.99 原价算，适合本来就要在 Hostinger 建站的人"
+   "note": "首年近乎免费，但第 2、3 年按 US$19.99 原价算，适合本来就要在 Hostinger 建站的人",
+   "verified": "2026-12-01"
+  },
+  {
+   "cat": "AI 订阅",
+   "name": "Google AI Pro 学生免费 1 年",
+   "spec": "",
+   "price": "$0",
+   "orig": "$19.99/月",
+   "code": "",
+   "region": "美国（其他地区为 AI Plus）",
+   "ends": "2026-12-31 前兑换",
+   "url": "https://one.google.com/ai-student",
+   "note": "美国 18+ 大学生送 12 个月 AI Pro（含 5TB 空间）；其他多数地区学生送 AI Plus。需 SheerID 验证、绑卡，到期自动续费记得取消。港澳不适用",
+   "verified": "2026-12-01",
+   "expires": "2026-12-31",
+   "src": "Google 官方学生页"
+  },
+  {
+   "cat": "AI 订阅",
+   "name": "Claude Pro 年付",
+   "spec": "",
+   "price": "$200/年",
+   "orig": "$240/年（月付）",
+   "code": "",
+   "region": "",
+   "ends": "",
+   "url": "https://claude.com/pricing",
+   "note": "折合约 $17/月，比月付省 $40。Anthropic 不发优惠码，年付是唯一官方折扣；iPhone 内购年付 $214.99 更贵",
+   "verified": "2026-12-01",
+   "expires": "",
+   "src": "claude.com/pricing"
+  },
+  {
+   "cat": "AI 订阅",
+   "name": "Grok · X Subscription Premium 买一送一",
+   "spec": "",
+   "price": "$30 用两个月",
+   "orig": "$60",
+   "code": "",
+   "region": "",
+   "ends": "约 12/2 结束（以页面倒计时为准）",
+   "url": "https://grok.com/plans",
+   "note": "grok.com 黑五活动：Premium 月付付 1 个月送 1 个月，之后 $30/月。年付为 10 个月价（$300/年）",
+   "verified": "2026-12-01",
+   "expires": "2026-12-02",
+   "src": "grok.com/plans"
+  },
+  {
+   "cat": "AI 订阅",
+   "name": "Perplexity 学生版 Education Pro",
+   "spec": "",
+   "price": "$10/月",
+   "orig": "$20/月",
+   "code": "",
+   "region": "",
+   "ends": "",
+   "url": "https://www.perplexity.ai/students",
+   "note": "学生／教师经 SheerID 验证后半价；非学生最省是 Pro 年付 $200",
+   "verified": "2026-12-01",
+   "expires": "",
+   "src": "perplexity.ai/students"
+  },
+  {
+   "cat": "AI 订阅",
+   "name": "ChatGPT Go",
+   "spec": "",
+   "price": "$8/月",
+   "orig": "",
+   "code": "",
+   "region": "",
+   "ends": "",
+   "url": "https://chatgpt.com/pricing",
+   "note": "OpenAI 目前无个人版促销、无年付；想省钱只能选 Go（可能有广告），Plus $20/月。学生 4 个月免费活动已于 10/31 结束",
+   "verified": "2026-12-01",
+   "expires": "",
+   "src": "chatgpt.com/pricing"
+  },
+  {
+   "cat": "AI Agent",
+   "name": "Hark",
+   "spec": "",
+   "price": "免费版可用",
+   "orig": "",
+   "code": "",
+   "region": "",
+   "ends": "",
+   "url": "https://hark.com",
+   "note": "能自己开浏览器办事的 AI 助理：订餐、比价、建网站、管 VPS。免费版可直接上手",
+   "verified": "2026-12-01",
+   "expires": "",
+   "src": "hark.com"
+  },
+  {
+   "cat": "数码",
+   "name": "Google Pixel 11 系列（美国官网）",
+   "spec": "",
+   "price": "$699 起",
+   "orig": "$899",
+   "code": "",
+   "region": "美国 Google Store",
+   "ends": "12/5 23:59 PT",
+   "url": "https://store.google.com/product/pixel_11_pro?hl=en-US",
+   "note": "Pixel 11 减 $200，11 Pro $749（减 $350），11 Pro XL $899（减 $400），仅无锁版；以旧换新另抵",
+   "verified": "2026-12-01",
+   "expires": "2026-12-05",
+   "src": "Google Store 官方"
+  },
+  {
+   "cat": "数码",
+   "name": "Sony WH-1000XM6 降噪耳机",
+   "spec": "",
+   "price": "$348",
+   "orig": "$459.99",
+   "code": "",
+   "region": "美国 Sony 官网",
+   "ends": "12/27",
+   "url": "https://electronics.sony.com/audio/headphones/headband/p/wh1000xm6-b",
+   "note": "Sony 官网史低价；订阅官网邮件再领 $25 券到 $323。WF-1000XM6 耳塞同期 $249.99",
+   "verified": "2026-12-01",
+   "expires": "2026-12-27",
+   "src": "electronics.sony.com"
+  },
+  {
+   "cat": "数码",
+   "name": "Samsung Galaxy S26 / S26+（美国官网）",
+   "spec": "",
+   "price": "减 $150～$200",
+   "orig": "",
+   "code": "",
+   "region": "美国 Samsung 官网",
+   "ends": "",
+   "url": "https://www.samsung.com/us/shop/cell-phone-offers",
+   "note": "不换机直减：S26 减 $150、S26+ 减 $200；或以旧换新最高抵 $340／$440",
+   "verified": "2026-12-01",
+   "expires": "",
+   "src": "samsung.com/us 优惠页"
+  },
+  {
+   "cat": "数码",
+   "name": "iPhone 18 Pro 运营商优惠",
+   "spec": "",
+   "price": "以旧换新最高减 $1,200",
+   "orig": "",
+   "code": "",
+   "region": "美国运营商（需签约）",
+   "ends": "",
+   "url": "https://www.apple.com/shop/buy-iphone/carrier-offers",
+   "note": "苹果官网很少直接降价；美国 AT&T 等运营商需开新线或签套餐，分 36 期账单抵扣，提前解约会失去余额",
+   "verified": "2026-12-01",
+   "expires": "",
+   "src": "Apple 官网运营商优惠页"
   }
  ]
 }

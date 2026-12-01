@@ -4,11 +4,11 @@
 <script>(function(){var t=localStorage.getItem("bf-theme");if(t)document.documentElement.dataset.theme=t})()</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>黑五好物 2026 · 生活404</title>
+<title>优惠雷达 · 年末特惠持续更新 · 生活404</title>
 <link rel="canonical" href="https://hei5.life404.cc/">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ff7c00'/%3E%3Ctext x='32' y='50' text-anchor='middle' font-family='Arial Black,Arial,Helvetica,sans-serif' font-weight='900' font-size='50' fill='%23111'%3E5%3C/text%3E%3C/svg%3E">
 <meta property="og:url" content="https://hei5.life404.cc/">
-<meta name="description" content="2026 黑色星期五 / 网络星期一 VPS、eSIM、域名、AI 软件与数码好物汇总，只收官方已公布的优惠。">
+<meta name="description" content="VPS、AI 订阅、AI 工具、数码、eSIM、域名的官方优惠汇总，每条标注核实日期，过期自动下沉。">
 <style>
 :root{--bg:#fbf8f4;--card:#fff;--line:#eee6dc;--txt:#1f1a15;--mut:#7d7268;--acc:#ff7c00;--acc-soft:#fff1e3;--accd:#e56a00;
 --sh:0 1px 2px rgba(120,70,20,.06),0 8px 24px -12px rgba(120,70,20,.18);--e:cubic-bezier(.25,1,.5,1)}
@@ -60,6 +60,7 @@ main{max-width:1180px;margin:0 auto;padding:18px 16px 64px}
 .code button{background:none;border:1px solid var(--line);color:var(--mut);border-radius:4px;font-size:12px;cursor:pointer;padding:2px 8px}
 .go{margin-top:auto;display:block;text-align:center;background:var(--acc-soft);color:var(--accd);border-radius:10px;padding:9px;text-decoration:none;font-weight:700;transition:all .2s var(--e)}
 .go:hover{background:var(--acc);color:#fff}
+.c.x{opacity:.5;filter:grayscale(1)}.c.x:hover{transform:none}.xt{font-size:11px;color:#fff;background:var(--mut);border-radius:4px;padding:1px 7px;white-space:nowrap}.disc{font-size:12px;color:var(--mut);margin-top:8px}
 .empty{color:var(--mut);text-align:center;padding:40px}
 footer{max-width:1180px;margin:0 auto;padding:0 16px 48px;color:var(--mut);font-size:12px;line-height:1.9}
 @media(max-width:640px){.hero{grid-template-columns:1fr;padding-top:40px}.big{text-align:left}.tabs{flex-basis:100%}input{width:auto;flex:1;min-width:0}.tg{flex:none}}
@@ -68,25 +69,26 @@ footer{max-width:1180px;margin:0 auto;padding:0 16px 48px;color:var(--mut);font-
 </head>
 <body>
 <header class="hero"><div>
-  <span class="tag">BLACK FRIDAY · CYBER MONDAY 2026</span>
-  <h1>黑五<b>好物</b>清单</h1>
-  <p class="sub">VPS、eSIM、域名、AI 软件、数码配件。只收商家官方已公布的优惠，价格以官网为准。</p>
+  <span class="tag">年末特惠 · 持续更新</span>
+  <h1>优惠<b>雷达</b></h1>
+  <p class="sub">VPS、AI 订阅、AI Agent、数码、eSIM、域名。只收商家官方公开的优惠，每条标注核实日期，过期自动下沉。</p>
+  <p class="disc">部分链接含推广返佣，价格以官网为准。</p>
   <div class="cd" id="cd"></div></div>
-  <div class="big">11.27<small>BLACK FRIDAY · 美东时间</small></div>
+  <div class="big" id="big">--<small id="bigs">条有效优惠</small></div>
 </header>
 <div class="bar"><div class="in">
   <div class="tabs" id="tabs"></div>
-  <input id="q" placeholder="搜索：iPhone / 9929 / Airalo…">
+  <input id="q" placeholder="搜索：Claude / 9929 / Pixel…">
   <button class="tg" id="tg" title="切换浅色/深色" aria-label="切换主题"></button>
 </div></div>
 <main><div class="grid" id="grid"></div></main>
 <footer id="ft"></footer>
 <script>
-const BF=new Date("2026-11-27T00:00:00-05:00"), CM=new Date("2026-12-01T00:00:00-05:00");
-function cd(){const n=new Date();let t=BF-n,l="距黑五";if(t<0){t=CM-n;l="距网一结束"}if(t<0){document.getElementById("cd").innerHTML="<div><b>已结束</b><span>明年见</span></div>";return}
-const p=x=>String(x).padStart(2,"0"),d=Math.floor(t/864e5),h=Math.floor(t/36e5)%24,m=Math.floor(t/6e4)%60,s=Math.floor(t/1e3)%60;
-document.getElementById("cd").innerHTML=`<div><b>${d}</b><span>${l} 天</span></div><div><b>${p(h)}</b><span>小时</span></div><div><b>${p(m)}</b><span>分钟</span></div><div><b class="s">${p(s)}</b><span>秒</span></div>`}
-cd();setInterval(cd,1000);
+const NODES=[["圣诞","2026-12-25T00:00:00+08:00"],["元旦","2027-01-01T00:00:00+08:00"],["春节","2027-02-06T00:00:00+08:00"]];
+function cd(){const n=new Date(),nx=NODES.find(x=>new Date(x[1])>n);if(!nx){document.getElementById("cd").innerHTML="";return}
+let t=new Date(nx[1])-n;const p=x=>String(x).padStart(2,"0"),d=Math.floor(t/864e5),h=Math.floor(t/36e5)%24,m=Math.floor(t/6e4)%60;
+document.getElementById("cd").innerHTML=`<div><b>${d}</b><span>距${nx[0]} 天</span></div><div><b>${p(h)}</b><span>小时</span></div><div><b class="s">${p(m)}</b><span>分钟</span></div>`}
+cd();setInterval(cd,30000);
 const tg=document.getElementById("tg");
 function isDark(){const t=document.documentElement.dataset.theme;return t?t=="dark":matchMedia("(prefers-color-scheme: dark)").matches}
 function tgIcon(){tg.textContent=isDark()?"☀️":"🌙"}
@@ -94,18 +96,25 @@ tg.onclick=()=>{const nt=isDark()?"light":"dark";document.documentElement.datase
 matchMedia("(prefers-color-scheme: dark)").addEventListener("change",tgIcon);tgIcon();
 const esc=s=>String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let all=[],cat="全部";
-fetch("/deals.json").then(r=>r.json()).then(j=>{all=j.items;document.getElementById("ft").innerHTML=`更新于 ${esc(j.updated)} · 共 ${all.length} 条 · 优惠信息整理自各商家官网与公告，价格、库存随时变化，下单前请以官网为准。部分商家链接含站长推荐码（RackNerd、DMIT、搬瓦工、CloudCone、ServerHost、六六云、Saily），不影响价格。<br>生活404 · 运行在德国 Nodaroo`;tabs();draw()});
-function tabs(){const cats=["全部",...new Set(all.map(x=>x.cat))];document.getElementById("tabs").innerHTML=cats.map(c=>`<button class="${c==cat?"on":""}" data-c="${esc(c)}">${esc(c)}<i>${c=="全部"?all.length:all.filter(x=>x.cat==c).length}</i></button>`).join("");
+const ORDER=["VPS","AI 订阅","AI Agent","数码","eSIM","域名建站"];
+const exp=x=>x.expires&&new Date()>new Date(x.expires+"T23:59:59-08:00");
+const md=s=>s?s.slice(5).replace("-","."):"";
+fetch("/deals.json").then(r=>r.json()).then(j=>{all=j.items.map((x,i)=>({...x,_i:i,_x:exp(x)}));
+const oi=c=>{const k=ORDER.indexOf(c);return k<0?99:k};
+all.sort((a,b)=>(a._x-b._x)||(oi(a.cat)-oi(b.cat))||(a._i-b._i));
+const live=all.filter(x=>!x._x).length,up=(j.updated||"").slice(5,10).replace("-",".");
+document.getElementById("big").innerHTML=`${live}<small>条有效优惠 · 最近更新 ${esc(up)}</small>`;document.getElementById("ft").innerHTML=`更新于 ${esc(j.updated)} · 共 ${all.length} 条 · 优惠信息整理自各商家官网与公告，价格、库存随时变化，下单前请以官网为准。部分商家链接含站长推荐码（RackNerd、DMIT、CloudCone、ServerHost、六六云、Vultr、DigitalOcean、Saily 等），不影响价格。<b>部分链接含推广返佣，价格以官网为准。</b>过期条目自动置灰下沉。<br>生活404 · 运行在德国 Nodaroo`;tabs();draw()});
+function tabs(){const cats=["全部",...ORDER.filter(c=>all.some(x=>x.cat==c)),...[...new Set(all.map(x=>x.cat))].filter(c=>!ORDER.includes(c))];document.getElementById("tabs").innerHTML=cats.map(c=>`<button class="${c==cat?"on":""}" data-c="${esc(c)}">${esc(c)}<i>${(c=="全部"?all:all.filter(x=>x.cat==c)).filter(x=>!x._x).length}</i></button>`).join("");
 document.querySelectorAll("#tabs button").forEach(b=>b.onclick=()=>{cat=b.dataset.c;tabs();draw()})}
 function draw(){const q=document.getElementById("q").value.trim().toLowerCase();
 const L=all.filter(x=>(cat=="全部"||x.cat==cat)&&(!q||JSON.stringify(x).toLowerCase().includes(q)));
-document.getElementById("grid").innerHTML=L.length?L.map(x=>`<div class="c">
-<div class="top"><div class="n">${esc(x.name)}</div><span class="cat">${esc(x.cat)}</span></div>
+document.getElementById("grid").innerHTML=L.length?L.map(x=>`<div class="c${x._x?" x":""}">
+<div class="top"><div class="n">${esc(x.name)}</div>${x._x?`<span class="xt">已过期</span>`:`<span class="cat">${esc(x.cat)}</span>`}</div>
 ${x.spec?`<div class="spec">${esc(x.spec)}</div>`:""}
 <div class="p"><b>${esc(x.price)}</b>${x.orig?`<s>${esc(x.orig)}</s>`:""}</div>
 ${x.note?`<div class="note">${esc(x.note)}</div>`:""}
-${x.code||x.ref?`<div class="codes">${[[x.code,x.ref?"黑五码":""],[x.ref,"邀请码"]].filter(c=>c[0]).map(c=>`<div class="code">${c[1]?`<span class="cl">${c[1]}</span>`:""}<code>${esc(c[0])}</code><button onclick="navigator.clipboard.writeText('${esc(c[0])}');this.textContent='已复制'">复制</button></div>`).join("")}</div>`:""}
-<div class="meta">${x.region?`<span>📍 ${esc(x.region)}</span>`:""}${x.ends?`<span>⏳ ${esc(x.ends)}</span>`:""}</div>
+${x.code||x.ref?`<div class="codes">${[[x.code,x.ref?"优惠码":""],[x.ref,"邀请码"]].filter(c=>c[0]).map(c=>`<div class="code">${c[1]?`<span class="cl">${c[1]}</span>`:""}<code>${esc(c[0])}</code><button onclick="navigator.clipboard.writeText('${esc(c[0])}');this.textContent='已复制'">复制</button></div>`).join("")}</div>`:""}
+<div class="meta">${x.region?`<span>📍 ${esc(x.region)}</span>`:""}${x.ends?`<span>⏳ ${esc(x.ends)}</span>`:""}${x.verified?`<span>✓ 核实 ${esc(md(x.verified))}${x.src?` · 来源 ${esc(x.src)}`:""}</span>`:""}</div>
 <a class="go" href="${esc(x.url)}" target="_blank" rel="noopener nofollow">去看看 →</a></div>`).join(""):`<div class="empty">没找到，换个词试试</div>`}
 document.getElementById("q").oninput=draw;
 </script>
