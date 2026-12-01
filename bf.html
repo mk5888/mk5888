@@ -75,7 +75,6 @@ footer{max-width:1180px;margin:0 auto;padding:0 16px 48px;color:var(--mut);font-
   <span class="tag">年末特惠 · 持续更新</span>
   <h1>优惠<b>雷达</b></h1>
   <p class="sub">VPS、AI 订阅、AI Agent、数码、eSIM、域名。只收商家官方公开的优惠，每条标注核实日期，过期自动下沉。</p>
-  <p class="disc">部分链接含推广返佣，价格以官网为准。</p>
   <div class="cd" id="cd"></div></div>
   <div class="big" id="big">--<small id="bigs">条有效优惠</small></div>
 </header>
@@ -106,7 +105,7 @@ fetch("/deals.json").then(r=>r.json()).then(j=>{all=j.items.map((x,i)=>({...x,_i
 const oi=c=>{const k=ORDER.indexOf(c);return k<0?99:k};
 all.sort((a,b)=>(a._x-b._x)||(oi(a.cat)-oi(b.cat))||(a._i-b._i));
 const live=all.filter(x=>!x._x).length,up=(j.updated||"").slice(5,10).replace("-",".");
-document.getElementById("big").innerHTML=`${live}<small>条有效优惠 · 最近更新 ${esc(up)}</small>`;document.getElementById("ft").innerHTML=`更新于 ${esc(j.updated)} · 共 ${all.length} 条 · 优惠信息整理自各商家官网与公告，价格、库存随时变化，下单前请以官网为准。部分商家链接含站长推荐码（RackNerd、DMIT、CloudCone、ServerHost、六六云、Vultr、DigitalOcean、Saily 等），不影响价格。<b>部分链接含推广返佣，价格以官网为准。</b>过期条目自动置灰下沉。<br>生活404 · 运行在德国 Nodaroo`;tabs();draw()});
+document.getElementById("big").innerHTML=`${live}<small>条有效优惠 · 最近更新 ${esc(up)}</small>`;document.getElementById("ft").innerHTML=`更新于 ${esc(j.updated)} · 共 ${all.length} 条 · 优惠信息整理自各商家官网与公告，价格、库存随时变化，下单前请以官网为准。含推广链接。过期条目自动置灰下沉。<br>生活404 · 运行在德国 Nodaroo`;tabs();draw()});
 function tabs(){const cats=["全部",...ORDER.filter(c=>all.some(x=>x.cat==c)),...[...new Set(all.map(x=>x.cat))].filter(c=>!ORDER.includes(c))];document.getElementById("tabs").innerHTML=cats.map(c=>`<button class="${c==cat?"on":""}" data-c="${esc(c)}">${esc(c)}<i>${(c=="全部"?all:all.filter(x=>x.cat==c)).filter(x=>!x._x).length}</i></button>`).join("");
 document.querySelectorAll("#tabs button").forEach(b=>b.onclick=()=>{cat=b.dataset.c;tabs();draw()})}
 function draw(){const q=document.getElementById("q").value.trim().toLowerCase();
