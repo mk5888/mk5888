@@ -231,15 +231,15 @@
   },
   {
    "cat": "VPS",
-   "name": "六六云 美国家宽IP AT&T",
-   "spec": "1C/1G/20G，200Mbps，2T/月",
-   "price": "¥200/月",
+   "name": "六六云 美西原生IP双ISP NTT（新IP）",
+   "spec": "1C/1G/15G，1Gbps，1T/月",
+   "price": "¥50/月",
    "orig": "",
-   "code": "",
-   "region": "美国，AT&T 家宽住宅IP",
+   "code": "year30off",
+   "region": "美西，NTT 线路，双ISP原生IP（全新IP段）",
    "ends": "",
-   "url": "https://666clouds.com/aff.php?aff=3161&pid=226",
-   "note": "真家宽住宅IP，适合需要住宅属性的业务；每批到货仅50个，常缺货，以下单页为准"
+   "url": "https://666clouds.com/aff.php?aff=3161&pid=191",
+   "note": "库存不限，四档可选（¥50–320/月）；测试IP 216.167.52.254；year30off 年付循环7折"
   },
   {
    "cat": "VPS",
