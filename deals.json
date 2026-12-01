@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 13:58 (UTC+8)",
+ "updated": "2026-12-01 14:45 (UTC+8)",
  "items": [
   {
    "cat": "VPS",
@@ -691,6 +691,66 @@
    "verified": "2026-12-01",
    "expires": "",
    "src": "hark.com"
+  },
+  {
+   "cat": "AI Agent",
+   "name": "Instinct",
+   "spec": "",
+   "price": "内测免费",
+   "orig": "",
+   "code": "",
+   "region": "",
+   "ends": "",
+   "url": "https://instinct.com/",
+   "note": "发短信或打电话就能用的个人 Agent，订菜、订票、约场地；目前邀请制或排队，条款保留以后收费",
+   "verified": "2026-12-01",
+   "expires": "",
+   "src": "instinct.com"
+  },
+  {
+   "cat": "AI Agent",
+   "name": "Cue（Manus 出品）",
+   "spec": "",
+   "price": "抢先体验免费",
+   "orig": "",
+   "code": "",
+   "region": "",
+   "ends": "",
+   "url": "https://cue.im/",
+   "note": "每个 Agent 有自己的电话、邮箱、钱包和电脑，可组队分工；需邀请码，Agent 电话号码另外收费",
+   "verified": "2026-12-01",
+   "expires": "",
+   "src": "cue.im"
+  },
+  {
+   "cat": "AI Agent",
+   "name": "Grok Bot（xAI）",
+   "spec": "",
+   "price": "含在 SuperGrok 订阅",
+   "orig": "",
+   "code": "",
+   "region": "",
+   "ends": "",
+   "url": "https://grok.com/news/introducing-grok-bot",
+   "note": "一组常驻 Bot 共用一台云电脑，可定时、多 Bot 协作；随 SuperGrok 等付费方案提供，测试中",
+   "verified": "2026-12-01",
+   "expires": "",
+   "src": "grok.com"
+  },
+  {
+   "cat": "AI Agent",
+   "name": "ChatGPT dots（OpenAI）",
+   "spec": "",
+   "price": "含在 ChatGPT Pro",
+   "orig": "",
+   "code": "",
+   "region": "",
+   "ends": "",
+   "url": "https://chatgpt.com/features/dots/",
+   "note": "常驻 Agent，自带云电脑和浏览器，接 4,000+ 应用，Slack／Teams 也能找它；Pro 版欧盟、英国、瑞士暂不提供",
+   "verified": "2026-12-01",
+   "expires": "",
+   "src": "chatgpt.com"
   },
   {
    "cat": "数码",
