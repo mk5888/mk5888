@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 13:40 (UTC+8)",
+ "updated": "2026-12-01 13:58 (UTC+8)",
  "items": [
   {
    "cat": "VPS",
@@ -169,6 +169,34 @@
    "url": "https://app.cloudcone.com/vps/529/create?token=ccturns9-stor-vps-2&ref=14968",
    "note": "110G大盘+7T流量，续费同价，做网盘/备份性价比高",
    "verified": "2026-12-01"
+  },
+  {
+   "cat": "VPS",
+   "name": "ServerHost Ryzen/i9 2GB 年付",
+   "spec": "2C Ryzen/i9 3.0GHz+/2G/50G NVMe/不限流量",
+   "price": "$35/年",
+   "orig": "$108/年",
+   "code": "SHRYZI92GB",
+   "region": "美国纽约布法罗，普通线路，1Gbps 不限流量",
+   "ends": "限量码，用完即止",
+   "url": "https://vpshostingservice.co/aff.php?aff=2463&pid=125",
+   "note": "高主频 Ryzen/i9，跑面板、Docker 很顺；结账手动填码",
+   "verified": "2026-12-01",
+   "src": "serverhost.com/lowend-ryzen.php"
+  },
+  {
+   "cat": "VPS",
+   "name": "ServerHost Ryzen/i9 4GB 年付",
+   "spec": "2C Ryzen/i9 3.0GHz+/4G/100G NVMe/不限流量",
+   "price": "$59/年",
+   "orig": "$216/年",
+   "code": "SHRYZI94GB",
+   "region": "美国纽约布法罗，普通线路，1Gbps 不限流量",
+   "ends": "限量码，用完即止",
+   "url": "https://vpshostingservice.co/aff.php?aff=2463&pid=104",
+   "note": "4G 内存 100G NVMe 年付不到 60 刀；结账手动填码",
+   "verified": "2026-12-01",
+   "src": "serverhost.com/lowend-ryzen.php"
   },
   {
    "cat": "VPS",
