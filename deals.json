@@ -87,6 +87,18 @@
   },
   {
    "cat": "VPS",
+   "name": "DMIT LAX.AS3.T1.WEE 洛杉矶年付",
+   "spec": "1C/1G/20G SSD/1T",
+   "price": "$36.90/年",
+   "orig": "",
+   "code": "",
+   "region": "美国洛杉矶，Tier 1 国际线路（无大陆优化）",
+   "ends": "",
+   "url": "https://www.dmit.io/aff.php?aff=31213&a=add&pid=270",
+   "note": "DMIT 美国最低年付款，库存时有时无"
+  },
+  {
+   "cat": "VPS",
    "name": "DMIT HKG.AS3.Pro.TINY 香港 CN2 GIA",
    "spec": "1C/1G/20G SSD/500G@1Gbps",
    "price": "$39.90/月",
