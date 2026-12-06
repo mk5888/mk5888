@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 10:10 (UTC+8)",
+ "updated": "2026-12-06 10:15 (UTC+8)",
  "items": [
   {
    "cat": "VPS",
@@ -632,21 +632,6 @@
    "verified": "2026-12-01",
    "expires": "",
    "src": "claude.com/pricing"
-  },
-  {
-   "cat": "AI 订阅",
-   "name": "Grok · X Subscription Premium 买一送一",
-   "spec": "",
-   "price": "$30 用两个月",
-   "orig": "$60",
-   "code": "",
-   "region": "",
-   "ends": "约 12/2 结束（以页面倒计时为准）",
-   "url": "https://grok.com/plans",
-   "note": "grok.com 黑五活动：Premium 月付付 1 个月送 1 个月，之后 $30/月。年付为 10 个月价（$300/年）",
-   "verified": "2026-12-01",
-   "expires": "2026-12-02",
-   "src": "grok.com/plans"
   },
   {
    "cat": "AI 订阅",
