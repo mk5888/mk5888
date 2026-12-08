@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07 10:20 (UTC+8)",
+ "updated": "2026-12-08 10:10 (UTC+8)",
  "items": [
   {
    "cat": "VPS",
@@ -12,7 +12,7 @@
    "ends": "",
    "url": "https://my.racknerd.com/aff.php?aff=4338&pid=952",
    "note": "入门建站/代理够用，续费同价",
-   "verified": "2026-12-07"
+   "verified": "2026-12-08"
   },
   {
    "cat": "VPS",
@@ -25,7 +25,7 @@
    "ends": "",
    "url": "https://my.racknerd.com/aff.php?aff=4338&pid=953",
    "note": "2核2G跑面板+Docker，续费同价",
-   "verified": "2026-12-07"
+   "verified": "2026-12-08"
   },
   {
    "cat": "VPS",
@@ -38,7 +38,7 @@
    "ends": "",
    "url": "https://my.racknerd.com/aff.php?aff=4338&pid=954",
    "note": "3核4G年付60刀，续费同价",
-   "verified": "2026-12-07"
+   "verified": "2026-12-08"
   },
   {
    "cat": "VPS",
@@ -51,7 +51,7 @@
    "ends": "",
    "url": "https://my.racknerd.com/aff.php?aff=4338&pid=955",
    "note": "6核6G、12T流量，续费同价",
-   "verified": "2026-12-07"
+   "verified": "2026-12-08"
   },
   {
    "cat": "VPS",
@@ -64,7 +64,7 @@
    "ends": "",
    "url": "https://my.racknerd.com/aff.php?aff=4338&pid=956",
    "note": "8G内存150G硬盘，跑多容器够用，续费同价",
-   "verified": "2026-12-07"
+   "verified": "2026-12-08"
   },
   {
    "cat": "VPS",
@@ -504,62 +504,6 @@
   },
   {
    "cat": "域名建站",
-   "name": "Namecheap .com 首年注册",
-   "spec": ".com 新注册首年（每人限 5 个，另收 ICANN 费 US$0.20）",
-   "price": "US$8.98",
-   "orig": "US$15.98",
-   "code": "THEGAMESTLD26",
-   "region": "",
-   "ends": "2026-12-04 23:59 ET",
-   "url": "https://www.namecheap.com/domain-web-hosting-ssl-deals/black-friday/",
-   "note": "同一个码还可以买 .xyz US$1.28、.shop US$0.48、.co US$3.48；续费按原价",
-   "verified": "2026-12-01",
-   "expires": "2026-12-04"
-  },
-  {
-   "cat": "域名建站",
-   "name": "Namecheap .com 转入",
-   "spec": ".com 转入（同时续费 1 年，每人最多 50 个）",
-   "price": "US$10.98",
-   "orig": "US$15.98",
-   "code": "THEGAMESDTR26",
-   "region": "",
-   "ends": "2026-12-04 23:59 ET",
-   "url": "https://www.namecheap.com/domain-web-hosting-ssl-deals/black-friday/",
-   "note": "转入时自动续费 1 年，相当于续费打折；.org 转入 US$11.48",
-   "verified": "2026-12-01",
-   "expires": "2026-12-04"
-  },
-  {
-   "cat": "域名建站",
-   "name": "Namecheap Stellar 共享主机",
-   "spec": "Stellar 主机 1 年（3 个网站、20GB SSD、可选美国/亚洲/欧洲/英国机房）",
-   "price": "US$15.72/首年（US$1.31/月）",
-   "orig": "US$5.88/月",
-   "code": "THEGAMESHOST26",
-   "region": "美国/亚洲/欧洲/英国机房",
-   "ends": "2026-12-04 23:59 ET",
-   "url": "https://www.namecheap.com/domain-web-hosting-ssl-deals/black-friday/",
-   "note": "首年 78% off；同一活动的 VPS Pulsar（2核2G）用码 THEGAMESVPS26，US$5.41/月",
-   "verified": "2026-12-01",
-   "expires": "2026-12-04"
-  },
-  {
-   "cat": "域名建站",
-   "name": "Spaceship .com 首年注册",
-   "spec": ".com 新注册首年",
-   "price": "US$3.60",
-   "orig": "US$10.38",
-   "code": "COM67",
-   "region": "",
-   "ends": "约 2026-12-04（第三方报道）",
-   "url": "https://www.spaceship.com/promos",
-   "note": "Namecheap 旗下，续费约 US$10.38，长期持有也划算，支持支付宝；同页 .net 码 NET19 US$4.78",
-   "verified": "2026-12-01",
-   "expires": "2026-12-04"
-  },
-  {
-   "cat": "域名建站",
    "name": "Dynadot 黑五注册特价（.xyz/.co/.me）",
    "spec": "首年注册：.xyz US$1.50；.co US$2.60（11/27 起）；.me US$1.99（11/27 起）",
    "price": ".xyz US$1.50 / .co US$2.60 / .me US$1.99",
@@ -571,20 +515,6 @@
    "note": "免码，各后缀活动时间不同，.co 和 .me 黑五当天（11/27）才开始",
    "verified": "2026-12-01",
    "expires": "2026-12-05"
-  },
-  {
-   "cat": "域名建站",
-   "name": "Porkbun 黑五 Superstore",
-   "spec": "首年注册：.io US$20.91，.xyz US$1.29，.shop US$2.06，.ai 不在其中",
-   "price": ".io US$20.91 / .xyz US$1.29",
-   "orig": ".io US$51.80 / .xyz US$14.21",
-   "code": "",
-   "region": "",
-   "ends": "2026-12-04 23:59 UTC",
-   "url": "https://porkbun.com/event/blackfriday",
-   "note": "免码，送免费 WHOIS 隐私和 SSL；.com 不打折，仍是平价 US$11.81",
-   "verified": "2026-12-01",
-   "expires": "2026-12-04"
   },
   {
    "cat": "域名建站",
