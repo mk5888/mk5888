@@ -14,8 +14,14 @@
 <meta name="keywords" content="VPS优惠,eSIM,个人Agent推荐,AI订阅,Claude,ChatGPT,Gemini,优惠码">
 <meta property="og:title" content="优惠雷达 · 年末特惠持续更新 · 生活404">
 <meta property="og:description" content="VPS优惠、eSIM、个人Agent推荐、AI订阅，每条标注核实日期。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="生活404">
+<meta property="og:image" content="https://raw.githubusercontent.com/mk5888/mk5888/bf-deals/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://raw.githubusercontent.com/mk5888/mk5888/bf-deals/og.png">
 <style>
-:root{--bg:#fbf8f4;--card:#fff;--line:#eee6dc;--txt:#1f1a15;--mut:#7d7268;--acc:#ff7c00;--acc-soft:#fff1e3;--accd:#e56a00;
+:root{--bg:#fbf8f4;--card:#fff;--line:#eee6dc;--txt:#1f1a15;--mut:#6b6158;--acc:#ff7c00;--acc-soft:#fff1e3;--accd:#e56a00;
 --sh:0 1px 2px rgba(120,70,20,.06),0 8px 24px -12px rgba(120,70,20,.18);--e:cubic-bezier(.25,1,.5,1)}
 :root[data-theme=dark]{--bg:#0e1014;--elev:#161922;--card:#1a1e29;--card-h:#202534;--pill:#232838;--line:#2a3042;--line2:#3a4259;--txt:#f3f5f8;--mut:#9aa3b5;--dim:#6f788a;--acc:#ff7a2f;--acc-soft:rgba(255,122,47,.14);--accd:#ff8e4d;--grn:#38c976;--sh:0 8px 24px rgba(0,0,0,.35);color-scheme:dark}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0e1014;--elev:#161922;--card:#1a1e29;--card-h:#202534;--pill:#232838;--line:#2a3042;--line2:#3a4259;--txt:#f3f5f8;--mut:#9aa3b5;--dim:#6f788a;--acc:#ff7a2f;--acc-soft:rgba(255,122,47,.14);--accd:#ff8e4d;--grn:#38c976;--sh:0 8px 24px rgba(0,0,0,.35);color-scheme:dark}}
@@ -97,7 +103,33 @@ main{max-width:1180px;margin:0 auto;padding:18px 16px 64px}
 .c.x{opacity:.5;filter:grayscale(1)}.c.x:hover{transform:none}.xt{font-size:11px;color:#fff;background:var(--mut);border-radius:4px;padding:1px 7px;white-space:nowrap}.disc{font-size:12px;color:var(--mut);margin-top:8px}
 .empty{color:var(--mut);text-align:center;padding:40px}
 footer{max-width:1180px;margin:0 auto;padding:0 16px 48px;color:var(--mut);font-size:12px;line-height:1.9}
-@media(max-width:640px){.hero{grid-template-columns:1fr;padding-top:40px}.big{text-align:left}.tabs{flex-basis:100%}input{width:auto;flex:1;min-width:0}.tg{flex:none}}
+.cdt{margin-top:22px;font-size:12px;color:var(--mut);font-weight:600;letter-spacing:.06em}
+.cdt+.cd{margin-top:6px}
+.qw{position:relative;display:flex;align-items:center}
+.qw input{padding-right:34px}
+.qx{position:absolute;right:8px;width:22px;height:22px;border:0;border-radius:99px;background:var(--line);color:var(--mut);cursor:pointer;font-size:13px;line-height:22px;padding:0;display:none}
+.qx.on{display:block}
+.chips{display:flex;gap:6px;flex-wrap:wrap;flex-basis:100%}
+.chips button{background:none;border:1px dashed var(--line);color:var(--mut);border-radius:99px;padding:3px 12px;font:inherit;font-size:13px;cursor:pointer}
+.chips button.on{border-style:solid;border-color:var(--acc);color:var(--acc);background:var(--acc-soft)}
+.chips button i{font-style:normal;opacity:.7;margin-left:3px;font-size:12px}
+.tiers{display:flex;flex-wrap:wrap;gap:6px}
+.tiers button{background:none;border:1px solid var(--line);color:var(--mut);border-radius:7px;padding:2px 9px;font:inherit;font-size:12px;cursor:pointer;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tiers button:hover{color:var(--txt)}
+.tiers button.on{border-color:var(--acc);color:var(--acc);background:var(--acc-soft);font-weight:600}
+.tiers button.xx{text-decoration:line-through;opacity:.6}
+.note{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;cursor:pointer}
+.note.open{display:block}
+.empty{grid-column:1/-1}
+.empty button{margin:12px 6px 0;background:var(--card);border:1px solid var(--line);color:var(--txt);border-radius:99px;padding:6px 16px;font:inherit;font-size:14px;cursor:pointer}
+.empty button:hover{border-color:var(--acc)}
+footer a{color:var(--accd);text-decoration:none}footer a:hover{text-decoration:underline}
+html.dk .qx{background:var(--pill)}
+html.dk .chips button{border-color:var(--line2)}
+html.dk .chips button.on,html.dk .tiers button.on{border-color:var(--acc);color:var(--acc)}
+html.dk .tiers button{border-color:var(--line)}
+html.dk .empty button{background:var(--elev)}
+@media(max-width:640px){.hero{grid-template-columns:1fr;padding-top:40px}.big{text-align:left}.tabs{flex-basis:100%}.qw{flex:1;min-width:0}input{width:100%}.tg{flex:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
@@ -106,21 +138,22 @@ footer{max-width:1180px;margin:0 auto;padding:0 16px 48px;color:var(--mut);font-
   <span class="tag">年末特惠 · 持续更新</span>
   <h1>优惠<b>雷达</b></h1>
   <p class="sub">VPS、AI 订阅、AI Agent、数码、eSIM、域名。只收商家官方公开的优惠，每条标注核实日期，过期自动下沉。</p>
-  <div class="cd" id="cd"></div></div>
+  <div class="cdt" id="cdt"></div><div class="cd" id="cd"></div></div>
   <div class="big" id="big">--<small id="bigs">条有效优惠</small></div>
 </header>
 <div class="bar"><div class="in">
   <div class="tabs" id="tabs"></div>
-  <input id="q" placeholder="搜索：Claude / 9929 / Pixel…">
+  <div class="qw"><input id="q" placeholder="搜索：Claude / 9929 / Pixel…" autocomplete="off"><button class="qx" id="qx" aria-label="清空搜索">×</button></div>
   <button class="tg" id="tg" title="切换浅色/深色" aria-label="切换主题"></button>
+  <div class="chips" id="chips"></div>
 </div></div>
 <main><div class="grid" id="grid"></div></main>
 <footer id="ft"></footer>
 <script>
 const NODES=[["圣诞","2026-12-25T00:00:00+08:00"],["元旦","2027-01-01T00:00:00+08:00"],["春节","2027-02-06T00:00:00+08:00"]];
-function cd(){const n=new Date(),nx=NODES.find(x=>new Date(x[1])>n);if(!nx){document.getElementById("cd").innerHTML="";return}
+function cd(){const n=new Date(),nx=NODES.find(x=>new Date(x[1])>n);if(!nx){document.getElementById("cd").innerHTML="";document.getElementById("cdt").textContent="";return}
 let t=new Date(nx[1])-n;const p=x=>String(x).padStart(2,"0"),d=Math.floor(t/864e5),h=Math.floor(t/36e5)%24,m=Math.floor(t/6e4)%60;
-document.getElementById("cd").innerHTML=`<div><b>${d}</b><span>距${nx[0]} 天</span></div><div><b>${p(h)}</b><span>小时</span></div><div><b class="s">${p(m)}</b><span>分钟</span></div>`}
+document.getElementById("cdt").textContent=`距${nx[0]}还有`;document.getElementById("cd").innerHTML=`<div><b>${d}</b><span>天</span></div><div><b>${p(h)}</b><span>小时</span></div><div><b class="s">${p(m)}</b><span>分钟</span></div>`}
 cd();setInterval(cd,30000);
 const tg=document.getElementById("tg");
 function isDark(){const t=document.documentElement.dataset.theme;return t?t=="dark":matchMedia("(prefers-color-scheme: dark)").matches}
@@ -128,28 +161,59 @@ function tgIcon(){const d=isDark();tg.textContent=d?"☀️":"🌙";document.doc
 tg.onclick=()=>{const nt=isDark()?"light":"dark";document.documentElement.dataset.theme=nt;localStorage.setItem("bf-theme",nt);tgIcon()};
 matchMedia("(prefers-color-scheme: dark)").addEventListener("change",tgIcon);tgIcon();
 const esc=s=>String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-let all=[],cat="全部";
+let all=[],cat="全部",qf="";const sel={};
 const ORDER=["VPS","AI 订阅","AI Agent","数码","eSIM","域名建站"];
 const exp=x=>x.expires&&new Date()>new Date(x.expires+"T23:59:59-08:00");
+const soon=x=>{if(!x.expires||x._x)return false;const t=new Date(x.expires+"T23:59:59-08:00")-new Date();return t>0&&t<72*36e5};
+const hasCode=x=>!!(x.code||x.ref);
+const QF={code:["🎟 有优惠码",hasCode],soon:["⏰ 72 小时内截止",soon]};
 const md=s=>s?s.slice(5).replace("-","."):"";
+const brand=x=>x.cat=="VPS"?x.name.split(/\s+/)[0]:"";
+const tierName=(x,b)=>x.name.slice(b.length).replace(/[（(][^）)]*[）)]/g,"").trim()||x.name;
+const qEl=document.getElementById("q"),qx=document.getElementById("qx");
+(function(){const u=new URLSearchParams(location.search);if(u.get("cat"))cat=u.get("cat");if(u.get("q"))qEl.value=u.get("q");if(QF[u.get("f")])qf=u.get("f")})();
+function syncURL(){const u=new URLSearchParams(location.search);["cat","q","f"].forEach(k=>u.delete(k));if(cat!="全部")u.set("cat",cat);const q=qEl.value.trim();if(q)u.set("q",q);if(qf)u.set("f",qf);const s=u.toString();history.replaceState(null,"",location.pathname+(s?"?"+s:"")+location.hash)}
 fetch("/deals.json").then(r=>r.json()).then(j=>{all=j.items.map((x,i)=>({...x,_i:i,_x:exp(x)}));
 const oi=c=>{const k=ORDER.indexOf(c);return k<0?99:k};
 all.sort((a,b)=>(a._x-b._x)||(oi(a.cat)-oi(b.cat))||(a._i-b._i));
 const live=all.filter(x=>!x._x).length,up=(j.updated||"").slice(5,10).replace("-",".");
-document.getElementById("big").innerHTML=`${live}<small>条有效优惠 · 最近更新 ${esc(up)}</small>`;document.getElementById("ft").innerHTML=`更新于 ${esc(j.updated)} · 共 ${all.length} 条 · 优惠信息整理自各商家官网与公告，价格、库存随时变化，下单前请以官网为准。含推广链接。过期条目自动置灰下沉。<br>生活404 · 运行在德国 Nodaroo`;tabs();draw()});
+document.getElementById("big").innerHTML=`${live}<small>条有效优惠 · 最近更新 ${esc(up)}</small>`;
+document.getElementById("ft").innerHTML=`更新于 ${esc(j.updated)} · 共 ${all.length} 条 · 优惠信息整理自各商家官网与公告，价格、库存随时变化，下单前请以官网为准。含推广链接。过期条目自动置灰下沉。<br><a href="mailto:hi@life404.cc?subject=${encodeURIComponent("优惠雷达：提交优惠 / 反馈失效")}">提交优惠 / 反馈失效</a> · <a href="https://life404.cc/" target="_blank" rel="noopener">生活404</a> · 运行在德国 Nodaroo`;
+if(cat!="全部"&&!all.some(x=>x.cat==cat))cat="全部";tabs();draw()});
 function tabs(){const cats=["全部",...ORDER.filter(c=>all.some(x=>x.cat==c)),...[...new Set(all.map(x=>x.cat))].filter(c=>!ORDER.includes(c))];document.getElementById("tabs").innerHTML=cats.map(c=>`<button class="${c==cat?"on":""}" data-c="${esc(c)}">${esc(c)}<i>${(c=="全部"?all:all.filter(x=>x.cat==c)).filter(x=>!x._x).length}</i></button>`).join("");
-document.querySelectorAll("#tabs button").forEach(b=>b.onclick=()=>{cat=b.dataset.c;tabs();draw()})}
-function draw(){const q=document.getElementById("q").value.trim().toLowerCase();
-const L=all.filter(x=>(cat=="全部"||x.cat==cat)&&(!q||JSON.stringify(x).toLowerCase().includes(q)));
-document.getElementById("grid").innerHTML=L.length?L.map(x=>`<div class="c${x._x?" x":""}">
-<div class="top"><div class="n">${esc(x.name)}</div>${x._x?`<span class="xt">已过期</span>`:`<span class="cat">${esc(x.cat)}</span>`}</div>
+document.querySelectorAll("#tabs button").forEach(b=>b.onclick=()=>{cat=b.dataset.c;tabs();draw()});
+const base=all.filter(x=>!x._x&&(cat=="全部"||x.cat==cat));
+document.getElementById("chips").innerHTML=Object.entries(QF).map(([k,[l,f]])=>{const n=base.filter(f).length;return n||qf==k?`<button class="${qf==k?"on":""}" data-f="${k}">${l}<i>${n}</i></button>`:""}).join("");
+document.querySelectorAll("#chips button").forEach(b=>b.onclick=()=>{qf=qf==b.dataset.f?"":b.dataset.f;tabs();draw()})}
+function card(g){const x=g.items[sel[g.key]??0]||g.items[0],gx=g.items.every(i=>i._x);
+const tiers=g.items.length>1?`<div class="tiers">${g.items.map((t,k)=>`<button class="${t===x?"on":""}${t._x?" xx":""}" data-g="${esc(g.key)}" data-k="${k}" title="${esc(t.name)}">${esc(tierName(t,g.key))}</button>`).join("")}</div>`:"";
+return `<div class="c${x._x?" x":""}">
+<div class="top"><div class="n">${g.items.length>1?`${esc(g.key)} <span style="color:var(--mut);font-weight:600;font-size:13px">· ${g.items.length} 款</span>`:esc(x.name)}</div>${gx||x._x?`<span class="xt">已过期</span>`:`<span class="cat">${esc(x.cat)}</span>`}</div>
+${tiers}${g.items.length>1?`<div class="n" style="font-size:14px">${esc(x.name)}</div>`:""}
 ${x.spec?`<div class="spec">${esc(x.spec)}</div>`:""}
 <div class="p"><b>${esc(x.price)}</b>${x.orig?`<s>${esc(x.orig)}</s>`:""}</div>
-${x.note?`<div class="note">${esc(x.note)}</div>`:""}
-${x.code||x.ref?`<div class="codes">${[[x.code,x.ref?"优惠码":""],[x.ref,"邀请码"]].filter(c=>c[0]).map(c=>`<div class="code">${c[1]?`<span class="cl">${c[1]}</span>`:""}<code>${esc(c[0])}</code><button onclick="navigator.clipboard.writeText('${esc(c[0])}');this.textContent='已复制'">复制</button></div>`).join("")}</div>`:""}
+${x.note?`<div class="note" title="${esc(x.note)}">${esc(x.note)}</div>`:""}
+${x.code||x.ref?`<div class="codes">${[[x.code,x.ref?"优惠码":""],[x.ref,"邀请码"]].filter(c=>c[0]).map(c=>`<div class="code">${c[1]?`<span class="cl">${c[1]}</span>`:""}<code>${esc(c[0])}</code><button data-copy="${esc(c[0])}">复制</button></div>`).join("")}</div>`:""}
 <div class="meta">${x.region?`<span>📍 ${esc(x.region)}</span>`:""}${x.ends?`<span>⏳ ${esc(x.ends)}</span>`:""}${x.verified?`<span>✓ 核实 ${esc(md(x.verified))}${x.src?` · 来源 ${esc(x.src)}`:""}</span>`:""}</div>
-<a class="go" href="${esc(x.url)}" target="_blank" rel="noopener nofollow">去看看 →</a></div>`).join(""):`<div class="empty">没找到，换个词试试</div>`}
-document.getElementById("q").oninput=draw;
+<a class="go" href="${esc(x.url)}" target="_blank" rel="noopener nofollow">去看看 →</a></div>`}
+function draw(){const q=qEl.value.trim().toLowerCase();qx.classList.toggle("on",!!q);syncURL();
+const L=all.filter(x=>(cat=="全部"||x.cat==cat)&&(!q||JSON.stringify(x).toLowerCase().includes(q))&&(!qf||QF[qf][1](x)));
+const groups=[],gm={};
+for(const x of L){const b=brand(x),n=b?L.filter(y=>brand(y)==b).length:1;
+ if(b&&n>1){if(!gm[b]){gm[b]={key:b,items:[]};groups.push(gm[b])}gm[b].items.push(x)}else groups.push({key:"_"+x._i,items:[x]})}
+for(const g of groups){g.items.sort((a,b)=>(a._x-b._x)||(a._i-b._i));if((sel[g.key]??0)>=g.items.length)sel[g.key]=0}
+groups.sort((a,b)=>(a.items.every(i=>i._x)-b.items.every(i=>i._x)));
+let empty=`<div class="empty">没找到相关优惠`;
+if(cat!="全部"||qf){empty+=`（当前：${esc(cat)}${qf?" · "+QF[qf][0]:""}）<br>`;if(cat!="全部"&&q)empty+=`<button data-act="all">在全部分类中搜索</button>`;empty+=`<button data-act="reset">重置所有筛选</button>`}else empty+=`，换个词试试<br><button data-act="reset">清空搜索</button>`;
+document.getElementById("grid").innerHTML=groups.length?groups.map(card).join(""):empty+`</div>`}
+document.getElementById("grid").addEventListener("click",e=>{const t=e.target;
+ if(t.dataset.g!=null&&t.dataset.k!=null){sel[t.dataset.g]=+t.dataset.k;draw();return}
+ if(t.dataset.copy!=null){navigator.clipboard.writeText(t.dataset.copy);t.textContent="已复制";return}
+ if(t.classList.contains("note")){t.classList.toggle("open");return}
+ if(t.dataset.act=="all"){cat="全部";tabs();draw()}
+ if(t.dataset.act=="reset"){cat="全部";qf="";qEl.value="";tabs();draw()}});
+qEl.oninput=()=>{tabs();draw()};
+qx.onclick=()=>{qEl.value="";qEl.focus();tabs();draw()};
 </script>
 </body>
 </html>
