@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 22:10 (UTC+8)",
+ "updated": "2026-12-09 23:10 (UTC+8)",
  "items": [
   {
    "cat": "VPS",
@@ -264,32 +264,6 @@
    "url": "https://m.do.co/c/36436c456837",
    "note": "走推荐链接注册的新用户可领试用额度，额度与有效期以官方页为准",
    "verified": "2026-12-01"
-  },
-  {
-   "cat": "VPS",
-   "name": "HostUS Black Friday 2026 - 1GB KVM",
-   "spec": "1C/1G/20G NVMe/1T",
-   "price": "$18.00/年",
-   "orig": "",
-   "code": "",
-   "region": "下单时选机房（达拉斯/洛杉矶/东京/新加坡/伦敦/阿姆斯特丹等，以下单页库存为准），1 IPv4+5 IPv6",
-   "ends": "",
-   "url": "https://my.hostus.us/store/2026-black-friday-end-of-year-specials",
-   "note": "老牌商家，亚太机房可选，NVMe+1Gbps，支持支付宝",
-   "verified": "2026-12-09"
-  },
-  {
-   "cat": "VPS",
-   "name": "HostUS Black Friday 2026 - 300GB Storage KVM",
-   "spec": "1C/512M/300G/1T",
-   "price": "$35.00/年",
-   "orig": "",
-   "code": "",
-   "region": "英国伦敦，1 IPv4+1 IPv6",
-   "ends": "",
-   "url": "https://my.hostus.us/store/2026-black-friday-end-of-year-specials",
-   "note": "300G存储小鸡年付35刀，适合欧洲异地备份",
-   "verified": "2026-12-09"
   },
   {
    "cat": "VPS",
