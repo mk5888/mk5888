@@ -173,7 +173,7 @@ const soon=x=>{if(!x.expires||x._x)return false;const t=new Date(x.expires+"T23:
 const hasCode=x=>!!(x.code||x.ref);
 const QF={code:["🎟 有优惠码",hasCode],soon:["⏰ 72 小时内截止",soon]};
 const md=s=>s?s.slice(5).replace("-","."):"";
-const brand=x=>x.cat=="VPS"?x.name.split(/\s+/)[0]:"";
+const brand=x=>"";/* 2026-12-11 VPS 不再合卡，每款單卡 */
 const tierName=(x,b)=>x.name.slice(b.length).replace(/[（(][^）)]*[）)]/g,"").trim()||x.name;
 const qEl=document.getElementById("q"),qx=document.getElementById("qx");
 (function(){const u=new URLSearchParams(location.search);if(u.get("cat"))cat=u.get("cat");if(u.get("q"))qEl.value=u.get("q");if(QF[u.get("f")])qf=u.get("f")})();
