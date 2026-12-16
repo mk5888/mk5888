@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 10:10 (UTC+8)",
+ "updated": "2026-12-16 10:15 (UTC+8)",
  "items": [
   {
    "cat": "VPS",
@@ -12,7 +12,7 @@
    "ends": "",
    "url": "https://my.racknerd.com/aff.php?aff=4338&pid=952",
    "note": "入门建站/代理够用，续费同价",
-   "verified": "2026-12-09"
+   "verified": "2026-12-16"
   },
   {
    "cat": "VPS",
@@ -25,7 +25,7 @@
    "ends": "",
    "url": "https://my.racknerd.com/aff.php?aff=4338&pid=953",
    "note": "2核2G跑面板+Docker，续费同价",
-   "verified": "2026-12-09"
+   "verified": "2026-12-16"
   },
   {
    "cat": "VPS",
@@ -38,7 +38,7 @@
    "ends": "",
    "url": "https://my.racknerd.com/aff.php?aff=4338&pid=954",
    "note": "3核4G年付60刀，续费同价",
-   "verified": "2026-12-09"
+   "verified": "2026-12-16"
   },
   {
    "cat": "VPS",
@@ -51,7 +51,7 @@
    "ends": "",
    "url": "https://my.racknerd.com/aff.php?aff=4338&pid=955",
    "note": "6核6G、12T流量，续费同价",
-   "verified": "2026-12-09"
+   "verified": "2026-12-16"
   },
   {
    "cat": "VPS",
@@ -64,7 +64,7 @@
    "ends": "",
    "url": "https://my.racknerd.com/aff.php?aff=4338&pid=956",
    "note": "8G内存150G硬盘，跑多容器够用，续费同价",
-   "verified": "2026-12-09"
+   "verified": "2026-12-16"
   },
   {
    "cat": "VPS",
@@ -117,6 +117,34 @@
    "url": "https://www.dmit.io/aff.php?aff=31213&a=add&pid=210",
    "note": "同价流量比 Pro 多",
    "verified": "2026-12-09"
+  },
+  {
+   "cat": "VPS",
+   "region": "洛杉矶，三网 CN2 GIA（Premium）",
+   "orig": "",
+   "code": "",
+   "ends": "",
+   "verified": "2026-12-16",
+   "src": "nodeseek/vpszhijia 2026-12-15 补货汇总（多家整理文一致）",
+   "name": "DMIT LAX.AS3.Pro.TINY 洛杉矶 CN2 GIA",
+   "spec": "1C/2G/20G SSD/1T@1Gbps",
+   "price": "$11.90/月",
+   "url": "https://www.dmit.io/aff.php?aff=31213&a=add&pid=253",
+   "note": "12/15 补货，最便宜的 CN2 GIA，库存以结算页为准"
+  },
+  {
+   "cat": "VPS",
+   "region": "洛杉矶，Tier 1 国际线路（无大陆优化）",
+   "orig": "",
+   "code": "",
+   "ends": "",
+   "verified": "2026-12-16",
+   "src": "nodeseek/vpszhijia 2026-12-15 补货汇总（多家整理文一致）",
+   "name": "DMIT LAX.AS3.T1.WEE 洛杉矶年付",
+   "spec": "1C/1G SSD，Tier 1 国际线路",
+   "price": "$36.90/年",
+   "url": "https://www.dmit.io/aff.php?aff=31213&a=add&pid=270",
+   "note": "12/15 补货，库存变化快，以结算页为准"
   },
   {
    "cat": "VPS",
@@ -429,20 +457,6 @@
   },
   {
    "cat": "域名建站",
-   "name": "Hostinger .com 首年 1 美分",
-   "spec": ".com 首年 US$0.01（必须一次注册 3 年）；新客也可选 1 年 US$5.99",
-   "price": "US$0.01/首年（3 年期）",
-   "orig": "US$19.99",
-   "code": "",
-   "region": "",
-   "ends": "2026-12-14",
-   "url": "https://www.hostinger.com/black-friday-domain-deals",
-   "note": "首年近乎免费，但第 2、3 年按 US$19.99 原价算，适合本来就要在 Hostinger 建站的人",
-   "verified": "2026-12-01",
-   "expires": "2026-12-14"
-  },
-  {
-   "cat": "域名建站",
    "name": "Cloudflare Registrar 成本价 .com",
    "spec": "注册、续费、转入同价，不加价；.online/.site/.store/.space 首年 $4.99",
    "price": "$11.17/年",
@@ -668,21 +682,6 @@
   },
   {
    "cat": "AI 订阅",
-   "name": "ElevenLabs Starter 首月 $1",
-   "spec": "AI 配音／语音克隆：Starter 首月 $1（之后 $6/月），Creator 首月 $11（之后 $22/月）",
-   "price": "$1/首月",
-   "orig": "$6/月",
-   "code": "",
-   "region": "全球",
-   "ends": "12/15",
-   "url": "https://elevenlabs.io/pricing",
-   "note": "官网横幅写明 12 月 15 日截止，每个账号限用一次；年付另享两个月免费",
-   "verified": "2026-12-09",
-   "expires": "2026-12-15",
-   "src": "elevenlabs.io/pricing"
-  },
-  {
-   "cat": "AI 订阅",
    "name": "Google AI Plus 入门档",
    "spec": "Gemini 4 Hydrogen、Gmail 里的 Gemini、400GB 云端空间",
    "price": "$4.99/月",
@@ -800,21 +799,6 @@
    "verified": "2026-12-09",
    "expires": "",
    "src": "IT之家 2026-12-08"
-  },
-  {
-   "cat": "数码",
-   "name": "REDMI K90 至尊版 16+256GB",
-   "spec": "天猫百亿补贴；满3000减300券 + 百亿补贴换新补贴 ¥442 + 国补 ¥500",
-   "price": "¥2,507",
-   "orig": "¥3,749",
-   "code": "",
-   "region": "天猫百亿补贴",
-   "ends": "12/14",
-   "url": "https://s.taobao.com/search?q=REDMI%20K90%E8%87%B3%E5%B0%8A%E7%89%88&tab=mall",
-   "note": "券需在天猫App“万券齐发-家电数码”领取；国补限地区并需实名；链接为天猫搜索页，进百亿补贴频道搜同款",
-   "verified": "2026-12-09",
-   "expires": "2026-12-14",
-   "src": "什么值得买 2026-12-06"
   },
   {
    "cat": "数码",
