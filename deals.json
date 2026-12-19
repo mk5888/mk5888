@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 23:30 (UTC+8)",
+ "updated": "2026-12-20 00:25 (UTC+8)",
  "items": [
   {
    "cat": "VPS",
@@ -129,18 +129,18 @@
   },
   {
    "cat": "VPS",
-   "name": "搬瓦工 CN2 GIA-E 40G（常规在售）",
-   "spec": "3C/2G/40G SSD/2T@2.5Gbps",
-   "price": "$299.99/年",
+   "name": "搬瓦工 CN2 GIA-E 40G",
+   "spec": "3C/2G/40G SSD/2T@2.5Gbps；半年 $169.99，年付 $299.99",
+   "price": "$89.99/季",
    "orig": "",
    "code": "",
    "region": "美国洛杉矶 DC6/DC9 等 15 个机房可选，三网 CN2 GIA 优化",
    "ends": "",
    "url": "https://bandwagonhost.com/aff.php?aff=42297&pid=88",
-   "note": "搬瓦工今年圣诞无活动、无优惠码；这款官方目录全机房有货，可免费换机房",
-   "verified": "2026-12-19",
+   "note": "三网 CN2 GIA 回国线路，季付 $89.99 起，15 个机房可免费切换",
+   "verified": "2026-12-20",
    "expires": "",
-   "src": "bandwagonhost.com/order/catalog.json 官方目录（2026-12-19 有货）"
+   "src": "bandwagonhost.com/cart.php 官方价目（2026-12-20 在售）"
   },
   {
    "cat": "VPS",
