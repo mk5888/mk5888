@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 10:15 (UTC+8)",
+ "updated": "2026-12-19 23:30 (UTC+8)",
  "items": [
   {
    "cat": "VPS",
@@ -11,8 +11,9 @@
    "region": "美国多机房可选（以下单页为准），普通线路",
    "ends": "",
    "url": "https://my.racknerd.com/aff.php?aff=4338&pid=952",
-   "note": "入门建站/代理够用，续费同价",
-   "verified": "2026-12-16"
+   "note": "入门建站/代理够用，续费同价；12 月另有免购买圣诞抽奖（至 12/31）",
+   "verified": "2026-12-19",
+   "src": "racknerd.com/specials 官方特价页（2026-12-19 核对）"
   },
   {
    "cat": "VPS",
@@ -25,7 +26,8 @@
    "ends": "",
    "url": "https://my.racknerd.com/aff.php?aff=4338&pid=953",
    "note": "2核2G跑面板+Docker，续费同价",
-   "verified": "2026-12-16"
+   "verified": "2026-12-19",
+   "src": "racknerd.com/specials 官方特价页（2026-12-19 核对）"
   },
   {
    "cat": "VPS",
@@ -38,7 +40,8 @@
    "ends": "",
    "url": "https://my.racknerd.com/aff.php?aff=4338&pid=954",
    "note": "3核4G年付60刀，续费同价",
-   "verified": "2026-12-16"
+   "verified": "2026-12-19",
+   "src": "racknerd.com/specials 官方特价页（2026-12-19 核对）"
   },
   {
    "cat": "VPS",
@@ -51,7 +54,8 @@
    "ends": "",
    "url": "https://my.racknerd.com/aff.php?aff=4338&pid=955",
    "note": "6核6G、12T流量，续费同价",
-   "verified": "2026-12-16"
+   "verified": "2026-12-19",
+   "src": "racknerd.com/specials 官方特价页（2026-12-19 核对）"
   },
   {
    "cat": "VPS",
@@ -64,7 +68,8 @@
    "ends": "",
    "url": "https://my.racknerd.com/aff.php?aff=4338&pid=956",
    "note": "8G内存150G硬盘，跑多容器够用，续费同价",
-   "verified": "2026-12-16"
+   "verified": "2026-12-19",
+   "src": "racknerd.com/specials 官方特价页（2026-12-19 核对）"
   },
   {
    "cat": "VPS",
@@ -77,7 +82,8 @@
    "ends": "",
    "url": "https://www.dmit.io/aff.php?aff=31213&a=add&pid=197",
    "note": "DMIT 香港最低年付款，库存时有时无",
-   "verified": "2026-12-09"
+   "verified": "2026-12-19",
+   "src": "dmit.io 下单页实测有货（2026-12-19）"
   },
   {
    "cat": "VPS",
@@ -90,7 +96,8 @@
    "ends": "",
    "url": "https://www.dmit.io/aff.php?aff=31213&a=add&pid=198",
    "note": "可月付试水",
-   "verified": "2026-12-09"
+   "verified": "2026-12-19",
+   "src": "dmit.io 下单页实测有货（2026-12-19）"
   },
   {
    "cat": "VPS",
@@ -103,7 +110,8 @@
    "ends": "",
    "url": "https://www.dmit.io/aff.php?aff=31213&a=add&pid=265",
    "note": "高端回国线路，适合对晚高峰要求高的用户",
-   "verified": "2026-12-09"
+   "verified": "2026-12-19",
+   "src": "dmit.io 下单页实测有货（2026-12-19）"
   },
   {
    "cat": "VPS",
@@ -116,48 +124,23 @@
    "ends": "",
    "url": "https://www.dmit.io/aff.php?aff=31213&a=add&pid=210",
    "note": "同价流量比 Pro 多",
-   "verified": "2026-12-09"
+   "verified": "2026-12-19",
+   "src": "dmit.io 下单页实测有货（2026-12-19）"
   },
   {
    "cat": "VPS",
-   "region": "洛杉矶，三网 CN2 GIA（Premium）",
+   "name": "搬瓦工 CN2 GIA-E 40G（常规在售）",
+   "spec": "3C/2G/40G SSD/2T@2.5Gbps",
+   "price": "$299.99/年",
    "orig": "",
    "code": "",
+   "region": "美国洛杉矶 DC6/DC9 等 15 个机房可选，三网 CN2 GIA 优化",
    "ends": "",
-   "verified": "2026-12-16",
-   "src": "nodeseek/vpszhijia 2026-12-15 补货汇总（多家整理文一致）",
-   "name": "DMIT LAX.AS3.Pro.TINY 洛杉矶 CN2 GIA",
-   "spec": "1C/2G/20G SSD/1T@1Gbps",
-   "price": "$11.90/月",
-   "url": "https://www.dmit.io/aff.php?aff=31213&a=add&pid=253",
-   "note": "12/15 补货，最便宜的 CN2 GIA，库存以结算页为准"
-  },
-  {
-   "cat": "VPS",
-   "region": "洛杉矶，Tier 1 国际线路（无大陆优化）",
-   "orig": "",
-   "code": "",
-   "ends": "",
-   "verified": "2026-12-16",
-   "src": "nodeseek/vpszhijia 2026-12-15 补货汇总（多家整理文一致）",
-   "name": "DMIT LAX.AS3.T1.WEE 洛杉矶年付",
-   "spec": "1C/1G SSD，Tier 1 国际线路",
-   "price": "$36.90/年",
-   "url": "https://www.dmit.io/aff.php?aff=31213&a=add&pid=270",
-   "note": "12/15 补货，库存变化快，以结算页为准"
-  },
-  {
-   "cat": "VPS",
-   "name": "搬瓦工 BIGGERBOX-20-1024 限量版",
-   "spec": "1C/1G/20G SSD/1T，1Gbps",
-   "price": "$37/年",
-   "orig": "",
-   "code": "",
-   "region": "美国洛杉矶 DC99，三网回程 CN2 GIA（直连中国优化），不可迁移机房",
-   "ends": "",
-   "url": "https://bwh81.net/aff.php?aff=42297&pid=152",
-   "note": "限量版，下单需邀请码；GFW 封 IP 30 天内也可退款；搬瓦工今年黑五无折扣，这款是目前最便宜的 CN2 GIA",
-   "verified": "2026-12-09"
+   "url": "https://bandwagonhost.com/aff.php?aff=42297&pid=88",
+   "note": "搬瓦工今年圣诞无活动、无优惠码；这款官方目录全机房有货，可免费换机房",
+   "verified": "2026-12-19",
+   "expires": "",
+   "src": "bandwagonhost.com/order/catalog.json 官方目录（2026-12-19 有货）"
   },
   {
    "cat": "VPS",
@@ -170,7 +153,8 @@
    "ends": "",
    "url": "https://app.cloudcone.com/vps/528/create?token=ccturns9-stor-vps-1&ref=14968",
    "note": "官网标Lifetime Recurring续费同价，大盘适合备份（SSD缓存盘非纯SSD）；预热码PREBF26已于11/20截止",
-   "verified": "2026-12-09"
+   "verified": "2026-12-19",
+   "src": "app.cloudcone.com 部署页（2026-12-19 可部署，续费同价）"
   },
   {
    "cat": "VPS",
@@ -183,49 +167,113 @@
    "ends": "",
    "url": "https://app.cloudcone.com/vps/529/create?token=ccturns9-stor-vps-2&ref=14968",
    "note": "110G大盘+7T流量，续费同价，做网盘/备份性价比高",
-   "verified": "2026-12-09"
+   "verified": "2026-12-19",
+   "src": "app.cloudcone.com 部署页（2026-12-19 可部署，续费同价）"
   },
   {
    "cat": "VPS",
-   "name": "ServerHost Linux VPS 1GB 年付",
-   "spec": "1C Xeon 2.0GHz+/1G/15G NVMe/不限流量",
-   "price": "$36/年",
-   "orig": "$60/年",
+   "name": "CloudCone BF-26-SSD-VPS-1 纯SSD",
+   "spec": "1C/1G/20G 纯SSD/3T@1Gbps",
+   "price": "$13.89/年起",
+   "orig": "",
    "code": "",
-   "region": "美国布法罗（另可选洛杉矶、多伦多、达拉斯、芝加哥），1Gbps 不限流量",
-   "ends": "",
-   "url": "https://vpshostingservice.co/aff.php?aff=2463&pid=130",
-   "note": "选年付自动省 40%，无需填码；入门跑节点、小站够用",
-   "verified": "2026-12-09",
-   "src": "vpshostingservice.co/order/linux-performance-vps/linux-vps-1-gb-25"
+   "region": "美国圣路易斯 $13.89 / 洛杉矶 DC4 $14.89，普通线路，1 IPv4+3 IPv6",
+   "ends": "黑五价延续中，未公布截止日",
+   "url": "https://app.cloudcone.com/vps/542/create?token=bf-26-ssd-vps-1&ref=14968",
+   "note": "纯SSD RAID-10，续费同价；圣诞专场页仍加密，先上黑五延续款",
+   "verified": "2026-12-19",
+   "expires": "",
+   "src": "hello.cloudcone.com/bf-2026-ssd-vps-sale 官方页 + 部署页（2026-12-19 可部署）"
   },
   {
    "cat": "VPS",
-   "name": "ServerHost Ryzen/i9 2GB 年付",
+   "name": "CloudCone BF-26-SSD-VPS-2 纯SSD",
+   "spec": "2C/2G/30G 纯SSD/6T@1Gbps",
+   "price": "$23.98/年起",
+   "orig": "",
+   "code": "",
+   "region": "美国圣路易斯 $23.98 / 洛杉矶 DC4 $24.98，普通线路，1 IPv4+3 IPv6",
+   "ends": "黑五价延续中，未公布截止日",
+   "url": "https://app.cloudcone.com/vps/543/create?token=bf-26-ssd-vps-2&ref=14968",
+   "note": "2核2G纯SSD年付24刀，续费同价，每账户限5台",
+   "verified": "2026-12-19",
+   "expires": "",
+   "src": "hello.cloudcone.com/bf-2026-ssd-vps-sale 官方页 + 部署页（2026-12-19 可部署）"
+  },
+  {
+   "cat": "VPS",
+   "name": "ServerHost 圣诞 Linux KVM 1GB",
+   "spec": "1C Xeon/1G/15G NVMe/不限流量",
+   "price": "$12.88/年",
+   "orig": "$60/年",
+   "code": "BOX1GBLX",
+   "region": "美国洛杉矶/布法罗等（以下单页为准），1Gbps 不限流量",
+   "ends": "圣诞促销，售完即止（未公布截止日）",
+   "url": "https://vpshostingservice.co/aff.php?aff=2463&pid=94",
+   "note": "选年付，结账手动填码；循环优惠续费同价",
+   "verified": "2026-12-19",
+   "expires": "",
+   "src": "serverhost.com/blackfriday/2026/ad.html 官方圣诞页（2026-12-19），购物车实测码有效"
+  },
+  {
+   "cat": "VPS",
+   "name": "ServerHost 圣诞 Linux KVM 2GB",
+   "spec": "1C Xeon/2G/30G NVMe/不限流量",
+   "price": "$19.99/年",
+   "orig": "$72/年",
+   "code": "BOX2GBLX",
+   "region": "美国洛杉矶/布法罗等（以下单页为准），1Gbps 不限流量",
+   "ends": "圣诞促销，售完即止（未公布截止日）",
+   "url": "https://vpshostingservice.co/aff.php?aff=2463&pid=95",
+   "note": "选年付，结账手动填码；2G 内存不到 20 刀",
+   "verified": "2026-12-19",
+   "expires": "",
+   "src": "serverhost.com/blackfriday/2026/ad.html 官方圣诞页（2026-12-19）"
+  },
+  {
+   "cat": "VPS",
+   "name": "ServerHost 圣诞 Linux KVM 4GB",
+   "spec": "2C Xeon/4G/60G NVMe/不限流量",
+   "price": "$29.99/年",
+   "orig": "$144/年",
+   "code": "BOX4GBLX",
+   "region": "美国洛杉矶/布法罗等（以下单页为准），1Gbps 不限流量",
+   "ends": "圣诞促销，售完即止（未公布截止日）",
+   "url": "https://vpshostingservice.co/aff.php?aff=2463&pid=96",
+   "note": "选年付，结账手动填码；4G 年付 30 刀",
+   "verified": "2026-12-19",
+   "expires": "",
+   "src": "serverhost.com/blackfriday/2026/ad.html 官方圣诞页（2026-12-19）"
+  },
+  {
+   "cat": "VPS",
+   "name": "ServerHost 圣诞 Ryzen/i9 2GB",
    "spec": "2C Ryzen/i9 3.0GHz+/2G/50G NVMe/不限流量",
-   "price": "$35/年",
+   "price": "$24.88/年",
    "orig": "$108/年",
-   "code": "SHRYZI92GB",
-   "region": "美国纽约布法罗，普通线路，1Gbps 不限流量",
-   "ends": "限量码，用完即止",
+   "code": "BOX2GBRYZ",
+   "region": "美国布法罗（以下单页为准），1Gbps 不限流量",
+   "ends": "圣诞促销，售完即止（未公布截止日）",
    "url": "https://vpshostingservice.co/aff.php?aff=2463&pid=125",
-   "note": "高主频 Ryzen/i9，跑面板、Docker 很顺；年付价需在结账填码（链接默认显示原价）",
-   "verified": "2026-12-09",
-   "src": "serverhost.com/lowend-ryzen.php"
+   "note": "选年付，结账手动填码；高主频跑面板、Docker 顺",
+   "verified": "2026-12-19",
+   "src": "serverhost.com/blackfriday/2026/ad.html 官方圣诞页（2026-12-19），购物车实测码有效",
+   "expires": ""
   },
   {
    "cat": "VPS",
-   "name": "ServerHost Ryzen/i9 4GB 年付",
+   "name": "ServerHost 圣诞 Ryzen/i9 4GB",
    "spec": "2C Ryzen/i9 3.0GHz+/4G/100G NVMe/不限流量",
-   "price": "$59/年",
+   "price": "$44.88/年",
    "orig": "$216/年",
-   "code": "SHRYZI94GB",
-   "region": "美国纽约布法罗，普通线路，1Gbps 不限流量",
-   "ends": "限量码，用完即止",
+   "code": "BOX4GBRYZ",
+   "region": "美国布法罗（以下单页为准），1Gbps 不限流量",
+   "ends": "圣诞促销，售完即止（未公布截止日）",
    "url": "https://vpshostingservice.co/aff.php?aff=2463&pid=104",
-   "note": "4G 内存 100G NVMe 年付不到 60 刀；年付价需在结账填码（链接默认显示原价）",
-   "verified": "2026-12-09",
-   "src": "serverhost.com/lowend-ryzen.php"
+   "note": "选年付，结账手动填码；4G/100G NVMe 年付 45 刀",
+   "verified": "2026-12-19",
+   "src": "serverhost.com/blackfriday/2026/ad.html 官方圣诞页（2026-12-19）",
+   "expires": ""
   },
   {
    "cat": "VPS",
@@ -238,7 +286,8 @@
    "ends": "",
    "url": "https://666clouds.com/aff.php?aff=3161&pid=232",
    "note": "四档可选（¥50–400/月）；year30off 年付循环7折",
-   "verified": "2026-12-09"
+   "verified": "2026-12-19",
+   "src": "666clouds.com/shop/232 官方选购页（2026-12-19 有货）"
   },
   {
    "cat": "VPS",
@@ -251,8 +300,8 @@
    "ends": "",
    "url": "https://666clouds.com/aff.php?aff=3161&pid=193",
    "note": "支持TikTok/ChatGPT、解锁Netflix；四档可选（¥55–440/月）；year30off 年付循环7折",
-   "verified": "2026-12-09",
-   "src": "666clouds.com 官方"
+   "verified": "2026-12-19",
+   "src": "666clouds.com/shop/193 官方选购页（2026-12-19 有货）"
   },
   {
    "cat": "VPS",
@@ -265,7 +314,8 @@
    "ends": "",
    "url": "https://666clouds.com/aff.php?aff=3161&pid=191",
    "note": "库存不限，四档可选（¥50–320/月）；测试IP 216.167.52.254；year30off 年付循环7折",
-   "verified": "2026-12-09"
+   "verified": "2026-12-19",
+   "src": "666clouds.com/shop/191 官方选购页（2026-12-19 有货）"
   },
   {
    "cat": "VPS",
@@ -278,20 +328,97 @@
    "ends": "",
    "url": "https://www.vultr.com/?ref=9939411-9J",
    "note": "走本链接注册的新用户送 $300 试用额度（30 天内有效，需绑定信用卡或 PayPal；限时活动，以官方页为准），适合短期测试线路和机房",
-   "verified": "2026-12-07"
+   "verified": "2026-12-19",
+   "src": "vultr.com 推荐计划 Give $300 Get $100（第三方 12/18 复核仍有效）"
   },
   {
    "cat": "VPS",
-   "name": "DigitalOcean Droplet（新用户试用额度）",
+   "name": "DigitalOcean Droplet（推荐链接注册）",
    "spec": "按小时计费，多机房，管理面板成熟",
-   "price": "新用户试用额度（以官方页为准）",
+   "price": "Droplet $4/月起，按秒计费",
    "orig": "",
    "code": "",
    "region": "全球多机房（含新加坡、旧金山、法兰克福）",
    "ends": "",
    "url": "https://m.do.co/c/36436c456837",
-   "note": "走推荐链接注册的新用户可领试用额度，额度与有效期以官方页为准",
-   "verified": "2026-12-01"
+   "note": "老牌云厂商，面板和文档成熟；现行推荐计划官方页未写明新用户赠金，以注册页为准",
+   "verified": "2026-12-19",
+   "src": "digitalocean.com/pricing 与 /referral-program（2026-12-19）"
+  },
+  {
+   "cat": "VPS",
+   "name": "Servitro 法兰克福 EPYC $1 Server",
+   "spec": "1C EPYC/1G/10G SSD/1T@1Gbps",
+   "price": "$12/年",
+   "orig": "",
+   "code": "",
+   "region": "德国法兰克福，普通线路，1 IPv4+/64 IPv6",
+   "ends": "圣诞促销，未公布截止日（抽奖 12/25 开奖）",
+   "url": "https://my.servitro.com/store/virtual-servers/usd1-server",
+   "note": "无需码，续费同价，7 天退款；做欧洲小鸡很便宜",
+   "verified": "2026-12-19",
+   "expires": "",
+   "src": "LowEndTalk Servitro 圣诞帖（2026-12-02）+ 官网购物车实测（2026-12-19）"
+  },
+  {
+   "cat": "VPS",
+   "name": "Servitro 法兰克福 EPYC Virtual-1 4GB",
+   "spec": "1C EPYC/4G/25G SSD/1T@10Gbps",
+   "price": "$20/年",
+   "orig": "$44/年",
+   "code": "S8KQX51KF6",
+   "region": "德国法兰克福，普通线路，1 IPv4+/64 IPv6",
+   "ends": "圣诞促销，未公布截止日",
+   "url": "https://my.servitro.com/cart.php?a=add&pid=1",
+   "note": "选年付，结账填码，循环优惠续费同价；4G 内存 20 刀",
+   "verified": "2026-12-19",
+   "expires": "",
+   "src": "LowEndTalk Servitro 圣诞帖（2026-12-02）+ 官网购物车实测（2026-12-19）"
+  },
+  {
+   "cat": "VPS",
+   "name": "Zenlayer 圣诞返现（弹性云 VPS）",
+   "spec": "1C/1G/20G NVMe，按秒计费",
+   "price": "约 $8.72/月起；消费满 $10 返 $20",
+   "orig": "",
+   "code": "",
+   "region": "洛杉矶、达拉斯、法兰克福、新加坡、香港等",
+   "ends": "12/31（UTC）前下单，消费累计至 2027/1/31",
+   "url": "https://console.zenlayer.com/zec/virtualMachine/create",
+   "note": "新开机器按消费分档返余额，最高返 $200，余额 100 天有效",
+   "verified": "2026-12-19",
+   "expires": "2026-12-31",
+   "src": "LowEndTalk Zenlayer 官方圣诞返现帖（2026-12-17）"
+  },
+  {
+   "cat": "VPS",
+   "name": "HostDare 洛杉矶 SSD1 NVMe",
+   "spec": "1C/1G/25G NVMe/1T@1Gbps",
+   "price": "$29.99/年",
+   "orig": "$39.99/年",
+   "code": "XY604XMHXK",
+   "region": "美国洛杉矶，普通线路（非 CN2 GIA）",
+   "ends": "12 月促销码，未公布截止日",
+   "url": "https://bill.hostdare.com/cart.php?a=add&pid=60&promocode=XY604XMHXK&billingcycle=annually",
+   "note": "码为 75 折、前 3 个账期有效；年付可发工单免费双倍内存和流量",
+   "verified": "2026-12-19",
+   "expires": "",
+   "src": "hostdare.com/promo.html 官方促销页 + 购物车实测（2026-12-19）"
+  },
+  {
+   "cat": "VPS",
+   "name": "HostDare 洛杉矶 ASSD1 AMD NVMe",
+   "spec": "1C EPYC/1G/25G NVMe/1T@1Gbps",
+   "price": "$31.49/年",
+   "orig": "$41.99/年",
+   "code": "XY604XMHXK",
+   "region": "美国洛杉矶，普通线路（非 CN2 GIA）",
+   "ends": "12 月促销码，未公布截止日",
+   "url": "https://bill.hostdare.com/cart.php?a=add&pid=170&promocode=XY604XMHXK&billingcycle=annually",
+   "note": "AMD EPYC 版，码为 75 折、前 3 个账期有效；可工单申请双倍内存和流量",
+   "verified": "2026-12-19",
+   "expires": "",
+   "src": "hostdare.com/promo.html 官方促销页 + 购物车实测（2026-12-19）"
   },
   {
    "cat": "VPS",
@@ -304,33 +431,8 @@
    "ends": "",
    "url": "https://clients.zgovps.com/index.php?/cart/special-offer/",
    "note": "欧洲9929优化线路入门价，特价页注明不退款",
-   "verified": "2026-12-09"
-  },
-  {
-   "cat": "VPS",
-   "name": "ZgoVPS 洛杉矶 ISP Specials Starter",
-   "spec": "1C/1G/10G NVMe/500G@200M",
-   "price": "$58.00/年",
-   "orig": "$72.00/年",
-   "code": "",
-   "region": "美国洛杉矶，电信CN2 GIA/联通9929/移动CMIN2三网优化",
-   "ends": "",
-   "url": "https://clients.zgovps.com/index.php?/cart/special-offer/",
-   "note": "三网精品线路年付58刀，带宽共享Fair Use，不适合跑大流量",
-   "verified": "2026-12-09"
-  },
-  {
-   "cat": "VPS",
-   "name": "CSTserver 洛杉矶 CN2 CVM EPYC X2",
-   "spec": "2C/2G/50G SSD/1T",
-   "price": "$3.19/月（年付约$31.92）",
-   "orig": "$7.98/月",
-   "code": "CSTOU4",
-   "region": "美国洛杉矶，三网优化（电信CN2 GIA/联通9929/移动CMIN2）",
-   "ends": "",
-   "url": "https://cstserver.com/cart.php?a=add&pid=356&mode=console&promocode=CSTOU4",
-   "note": "三网精品线路折后月付3刀出头；网友反馈口子约30Mbps、IP被墙不可换，适合轻量自用",
-   "verified": "2026-12-09"
+   "verified": "2026-12-19",
+   "src": "clients.zgovps.com 特价页（2026-12-19 有货）"
   },
   {
    "cat": "eSIM",
