@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 00:25 (UTC+8)",
+ "updated": "2026-12-23 10:15 (UTC+8)",
  "items": [
   {
    "cat": "VPS",
@@ -12,7 +12,7 @@
    "ends": "",
    "url": "https://my.racknerd.com/aff.php?aff=4338&pid=952",
    "note": "入门建站/代理够用，续费同价；12 月另有免购买圣诞抽奖（至 12/31）",
-   "verified": "2026-12-19",
+   "verified": "2026-12-23",
    "src": "racknerd.com/specials 官方特价页（2026-12-19 核对）"
   },
   {
@@ -26,7 +26,7 @@
    "ends": "",
    "url": "https://my.racknerd.com/aff.php?aff=4338&pid=953",
    "note": "2核2G跑面板+Docker，续费同价",
-   "verified": "2026-12-19",
+   "verified": "2026-12-23",
    "src": "racknerd.com/specials 官方特价页（2026-12-19 核对）"
   },
   {
@@ -40,7 +40,7 @@
    "ends": "",
    "url": "https://my.racknerd.com/aff.php?aff=4338&pid=954",
    "note": "3核4G年付60刀，续费同价",
-   "verified": "2026-12-19",
+   "verified": "2026-12-23",
    "src": "racknerd.com/specials 官方特价页（2026-12-19 核对）"
   },
   {
@@ -54,7 +54,7 @@
    "ends": "",
    "url": "https://my.racknerd.com/aff.php?aff=4338&pid=955",
    "note": "6核6G、12T流量，续费同价",
-   "verified": "2026-12-19",
+   "verified": "2026-12-23",
    "src": "racknerd.com/specials 官方特价页（2026-12-19 核对）"
   },
   {
@@ -68,64 +68,8 @@
    "ends": "",
    "url": "https://my.racknerd.com/aff.php?aff=4338&pid=956",
    "note": "8G内存150G硬盘，跑多容器够用，续费同价",
-   "verified": "2026-12-19",
+   "verified": "2026-12-23",
    "src": "racknerd.com/specials 官方特价页（2026-12-19 核对）"
-  },
-  {
-   "cat": "VPS",
-   "name": "DMIT HKG.AS3.T1.WEE 香港年付",
-   "spec": "1C/1G/20G SSD/1T@4Gbps",
-   "price": "$36.90/年",
-   "orig": "",
-   "code": "",
-   "region": "香港，Tier 1 国际线路（无大陆优化）",
-   "ends": "",
-   "url": "https://www.dmit.io/aff.php?aff=31213&a=add&pid=197",
-   "note": "DMIT 香港最低年付款，库存时有时无",
-   "verified": "2026-12-19",
-   "src": "dmit.io 下单页实测有货（2026-12-19）"
-  },
-  {
-   "cat": "VPS",
-   "name": "DMIT HKG.AS3.T1.TINY 香港",
-   "spec": "1C/1G/20G SSD/2T@4Gbps",
-   "price": "$6.90/月",
-   "orig": "",
-   "code": "",
-   "region": "香港，Tier 1 国际线路（无大陆优化）",
-   "ends": "",
-   "url": "https://www.dmit.io/aff.php?aff=31213&a=add&pid=198",
-   "note": "可月付试水",
-   "verified": "2026-12-19",
-   "src": "dmit.io 下单页实测有货（2026-12-19）"
-  },
-  {
-   "cat": "VPS",
-   "name": "DMIT HKG.AS3.Pro.TINY 香港 CN2 GIA",
-   "spec": "1C/1G/20G SSD/500G@1Gbps",
-   "price": "$39.90/月",
-   "orig": "",
-   "code": "",
-   "region": "香港，三网 CN2 GIA（Premium）",
-   "ends": "",
-   "url": "https://www.dmit.io/aff.php?aff=31213&a=add&pid=265",
-   "note": "高端回国线路，适合对晚高峰要求高的用户",
-   "verified": "2026-12-19",
-   "src": "dmit.io 下单页实测有货（2026-12-19）"
-  },
-  {
-   "cat": "VPS",
-   "name": "DMIT HKG.AS3.EB.TINY 香港 CMIN2",
-   "spec": "1C/1G/20G SSD/800G@1Gbps",
-   "price": "$39.90/月",
-   "orig": "",
-   "code": "",
-   "region": "香港，移动 CMIN2（Eyeball）",
-   "ends": "",
-   "url": "https://www.dmit.io/aff.php?aff=31213&a=add&pid=210",
-   "note": "同价流量比 Pro 多",
-   "verified": "2026-12-19",
-   "src": "dmit.io 下单页实测有货（2026-12-19）"
   },
   {
    "cat": "VPS",
