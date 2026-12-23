@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 10:15 (UTC+8)",
+ "updated": "2026-12-24 08:05 (UTC+8)",
  "items": [
   {
    "cat": "VPS",
@@ -97,8 +97,8 @@
    "ends": "",
    "url": "https://app.cloudcone.com/vps/528/create?token=ccturns9-stor-vps-1&ref=14968",
    "note": "官网标Lifetime Recurring续费同价，大盘适合备份（SSD缓存盘非纯SSD）；预热码PREBF26已于11/20截止",
-   "verified": "2026-12-19",
-   "src": "app.cloudcone.com 部署页（2026-12-19 可部署，续费同价）"
+   "verified": "2026-12-24",
+   "src": "app.cloudcone.com 部署页（2026-12-24 可部署，续费同价）"
   },
   {
    "cat": "VPS",
@@ -111,8 +111,8 @@
    "ends": "",
    "url": "https://app.cloudcone.com/vps/529/create?token=ccturns9-stor-vps-2&ref=14968",
    "note": "110G大盘+7T流量，续费同价，做网盘/备份性价比高",
-   "verified": "2026-12-19",
-   "src": "app.cloudcone.com 部署页（2026-12-19 可部署，续费同价）"
+   "verified": "2026-12-24",
+   "src": "app.cloudcone.com 部署页（2026-12-24 可部署，续费同价）"
   },
   {
    "cat": "VPS",
@@ -124,10 +124,10 @@
    "region": "美国圣路易斯 $13.89 / 洛杉矶 DC4 $14.89，普通线路，1 IPv4+3 IPv6",
    "ends": "黑五价延续中，未公布截止日",
    "url": "https://app.cloudcone.com/vps/542/create?token=bf-26-ssd-vps-1&ref=14968",
-   "note": "纯SSD RAID-10，续费同价；圣诞专场页仍加密，先上黑五延续款",
-   "verified": "2026-12-19",
+   "note": "纯SSD RAID-10，续费同价；黑五延续款 12/24 仍可部署，1G/2G 比圣诞款更便宜",
+   "verified": "2026-12-24",
    "expires": "",
-   "src": "hello.cloudcone.com/bf-2026-ssd-vps-sale 官方页 + 部署页（2026-12-19 可部署）"
+   "src": "hello.cloudcone.com/bf-2026-ssd-vps-sale 官方页 + 部署页（2026-12-24 可部署）"
   },
   {
    "cat": "VPS",
@@ -140,9 +140,39 @@
    "ends": "黑五价延续中，未公布截止日",
    "url": "https://app.cloudcone.com/vps/543/create?token=bf-26-ssd-vps-2&ref=14968",
    "note": "2核2G纯SSD年付24刀，续费同价，每账户限5台",
-   "verified": "2026-12-19",
+   "verified": "2026-12-24",
    "expires": "",
-   "src": "hello.cloudcone.com/bf-2026-ssd-vps-sale 官方页 + 部署页（2026-12-19 可部署）"
+   "src": "hello.cloudcone.com/bf-2026-ssd-vps-sale 官方页 + 部署页（2026-12-24 可部署）"
+  },
+  {
+   "cat": "VPS",
+   "name": "CloudCone 圣诞 XMAS26-SSD-VPS-1 纯SSD",
+   "spec": "2C/1G/20G 纯SSD/4T@1Gbps",
+   "price": "$15.99/年起",
+   "orig": "",
+   "code": "",
+   "region": "美国圣路易斯 $15.99 / 洛杉矶 DC4 $16.99，普通线路，1 IPv4+3 IPv6",
+   "ends": "圣诞专场，未公布截止日，售完即止",
+   "url": "https://app.cloudcone.com/vps/557/create?token=xmas26-ssd-vps-1&ref=14968",
+   "note": "2026 圣诞新款：比黑五款多 1 核、多 1T 流量，续费同价；每账户限 3 台，不可升级",
+   "verified": "2026-12-24",
+   "expires": "",
+   "src": "hello.cloudcone.com/christmas-2026-ssd-vps-sale 官方页 + 部署页（2026-12-24 可部署）"
+  },
+  {
+   "cat": "VPS",
+   "name": "CloudCone 圣诞 XMAS26-SSD-VPS-3 纯SSD",
+   "spec": "7C/4G/60G 纯SSD/10T@1Gbps",
+   "price": "$49.49/年起",
+   "orig": "",
+   "code": "",
+   "region": "美国圣路易斯 $49.49 / 洛杉矶 DC4 $50.49，普通线路，1 IPv4+3 IPv6",
+   "ends": "圣诞专场，未公布截止日，售完即止",
+   "url": "https://app.cloudcone.com/vps/559/create?token=xmas26-ssd-vps-3&ref=14968",
+   "note": "4G 内存年付不到 50 刀，比 RackNerd 4G 便宜 $10.5 且多 4 核 3T 流量；续费同价，每账户限 2 台",
+   "verified": "2026-12-24",
+   "expires": "",
+   "src": "hello.cloudcone.com/christmas-2026-ssd-vps-sale 官方页 + 部署页（2026-12-24 可部署）"
   },
   {
    "cat": "VPS",
