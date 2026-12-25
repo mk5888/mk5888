@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 09:00 (UTC+8)",
+ "updated": "2026-12-25 09:05 (UTC+8)",
  "items": [
   {
    "cat": "VPS",
@@ -860,6 +860,21 @@
    "verified": "2026-12-01",
    "expires": "",
    "src": "chatgpt.com"
+  },
+  {
+   "cat": "AI Agent",
+   "name": "Claude Duet（Anthropic）",
+   "spec": "",
+   "price": "含在 Claude Pro 起",
+   "orig": "",
+   "code": "",
+   "region": "",
+   "ends": "",
+   "url": "https://claude.com/product/claude-duet",
+   "note": "主动型工作 Agent，独立 App（iOS／Android／Mac／网页）：自己看邮箱日历接活、写稿做 PPT，发信付款前先问你；需 Pro／Max／Ultra／Team，共用套餐额度，欧盟、英国、瑞士暂不提供",
+   "verified": "2026-12-25",
+   "expires": "",
+   "src": "claude.com"
   },
   {
    "cat": "数码",
