@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 08:05 (UTC+8)",
+ "updated": "2026-12-25",
  "items": [
   {
    "cat": "VPS",
@@ -815,6 +815,21 @@
    "verified": "2026-12-01",
    "expires": "",
    "src": "cue.im"
+  },
+  {
+   "cat": "AI Agent",
+   "name": "Pickle（韩国版 Muse）",
+   "spec": "",
+   "price": "免费（有用量限制）",
+   "orig": "",
+   "code": "",
+   "region": "",
+   "ends": "",
+   "url": "https://pickle.com/i/SVC45M3J2K58",
+   "note": "YC 出品的个人 Agent，iOS/Android：代打电话、订餐订票、网购下单；加好友后双方的 Pickle 能互相聊天约时间。韩国最火，连 Naver、Kakao；通过此邀请链接加入",
+   "verified": "2026-12-25",
+   "expires": "",
+   "src": "pickle.com"
   },
   {
    "cat": "AI Agent",
