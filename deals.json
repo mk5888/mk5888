@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 11:50 (UTC+8)",
+ "updated": "2026-12-27 13:20 (UTC+8)",
  "items": [
   {
    "cat": "VPS",
@@ -228,33 +228,33 @@
   },
   {
    "cat": "VPS",
-   "name": "ServerHost Boxing Day Ryzen/i9 2GB",
+   "name": "ServerHost LowEnd Ryzen/i9 2GB",
    "spec": "2C Ryzen/i9 3.0GHz+/2G/50G NVMe/不限流量",
-   "price": "$21.99/年",
+   "price": "$35/年",
    "orig": "$108/年",
-   "code": "BOX2GBRYZ",
+   "code": "SHRYZI92GB",
    "region": "美国布法罗（以下单页为准），1Gbps 不限流量",
-   "ends": "Boxing Day 闪购：12/27 13:00（北京时间）截止，每款限 100 台",
+   "ends": "限量 200 单，售完即止",
    "url": "https://vpshostingservice.co/aff.php?aff=2463&pid=125",
-   "note": "Boxing Day 闪购价，选年付填码；高主频跑面板、Docker 顺，12/27 13:00 截止",
+   "note": "结账手动填码",
    "verified": "2026-12-27",
-   "src": "serverhost.com/blackfriday/2026/ad.html 官方 Boxing Day 闪购页（2026-12-27 核对）",
-   "expires": "2026-12-26"
+   "src": "serverhost.com/lowend-ryzen.php 官方 LowEndTalk 专属页（2026-12-27 13:20 核对）",
+   "expires": ""
   },
   {
    "cat": "VPS",
-   "name": "ServerHost Boxing Day Ryzen/i9 4GB",
+   "name": "ServerHost LowEnd Ryzen/i9 4GB",
    "spec": "2C Ryzen/i9 3.0GHz+/4G/100G NVMe/不限流量",
-   "price": "$41.99/年",
+   "price": "$59/年",
    "orig": "$216/年",
-   "code": "BOX4GBRYZ",
+   "code": "SHRYZI94GB",
    "region": "美国布法罗（以下单页为准），1Gbps 不限流量",
-   "ends": "Boxing Day 闪购：12/27 13:00（北京时间）截止，每款限 100 台",
+   "ends": "限量 200 单，售完即止",
    "url": "https://vpshostingservice.co/aff.php?aff=2463&pid=104",
-   "note": "Boxing Day 闪购价，选年付填码；4G/100G NVMe 年付 42 刀，12/27 13:00 截止",
+   "note": "结账手动填码",
    "verified": "2026-12-27",
-   "src": "serverhost.com/blackfriday/2026/ad.html 官方 Boxing Day 闪购页（2026-12-27 核对）",
-   "expires": "2026-12-26"
+   "src": "serverhost.com/lowend-ryzen.php 官方 LowEndTalk 专属页（2026-12-27 13:20 核对）",
+   "expires": ""
   },
   {
    "cat": "VPS",
