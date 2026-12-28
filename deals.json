@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 13:20 (UTC+8)",
+ "updated": "2026-12-28 10:10 (UTC+8)",
  "items": [
   {
    "cat": "VPS",
@@ -183,51 +183,6 @@
   },
   {
    "cat": "VPS",
-   "name": "ServerHost Boxing Day Linux KVM 1GB",
-   "spec": "1C Xeon/1G/15G NVMe/不限流量",
-   "price": "$10.88/年",
-   "orig": "",
-   "code": "BOX1GBLX",
-   "region": "美国洛杉矶/布法罗等（以下单页为准），1Gbps 不限流量",
-   "ends": "Boxing Day 闪购：12/27 13:00（北京时间）截止，每款限 100 台",
-   "url": "https://vpshostingservice.co/aff.php?aff=2463&pid=94",
-   "note": "Boxing Day 闪购价，选年付填码；12/27 13:00 截止，循环优惠续费同价",
-   "verified": "2026-12-27",
-   "expires": "2026-12-26",
-   "src": "serverhost.com/blackfriday/2026/ad.html 官方 Boxing Day 闪购页（2026-12-27 核对）"
-  },
-  {
-   "cat": "VPS",
-   "name": "ServerHost Boxing Day Linux KVM 2GB",
-   "spec": "1C Xeon/2G/30G NVMe/不限流量",
-   "price": "$17.99/年",
-   "orig": "$72/年",
-   "code": "BOX2GBLX",
-   "region": "美国洛杉矶/布法罗等（以下单页为准），1Gbps 不限流量",
-   "ends": "Boxing Day 闪购：12/27 13:00（北京时间）截止，每款限 100 台",
-   "url": "https://vpshostingservice.co/aff.php?aff=2463&pid=95",
-   "note": "Boxing Day 闪购价，选年付填码；2G 内存不到 18 刀，12/27 13:00 截止",
-   "verified": "2026-12-27",
-   "expires": "2026-12-26",
-   "src": "serverhost.com/blackfriday/2026/ad.html 官方 Boxing Day 闪购页（2026-12-27 核对）"
-  },
-  {
-   "cat": "VPS",
-   "name": "ServerHost Boxing Day Linux KVM 4GB",
-   "spec": "2C Xeon/4G/60G NVMe/不限流量",
-   "price": "$26.99/年",
-   "orig": "$144/年",
-   "code": "BOX4GBLX",
-   "region": "美国洛杉矶/布法罗等（以下单页为准），1Gbps 不限流量",
-   "ends": "Boxing Day 闪购：12/27 13:00（北京时间）截止，每款限 100 台",
-   "url": "https://vpshostingservice.co/aff.php?aff=2463&pid=96",
-   "note": "Boxing Day 闪购价，选年付填码；4G 年付 27 刀，12/27 13:00 截止",
-   "verified": "2026-12-27",
-   "expires": "2026-12-26",
-   "src": "serverhost.com/blackfriday/2026/ad.html 官方 Boxing Day 闪购页（2026-12-27 核对）"
-  },
-  {
-   "cat": "VPS",
    "name": "ServerHost LowEnd Ryzen/i9 2GB",
    "spec": "2C Ryzen/i9 3.0GHz+/2G/50G NVMe/不限流量",
    "price": "$35/年",
@@ -237,7 +192,7 @@
    "ends": "限量 200 单，售完即止",
    "url": "https://vpshostingservice.co/aff.php?aff=2463&pid=125",
    "note": "结账手动填码",
-   "verified": "2026-12-27",
+   "verified": "2026-12-28",
    "src": "serverhost.com/lowend-ryzen.php 官方 LowEndTalk 专属页（2026-12-27 13:20 核对）",
    "expires": ""
   },
@@ -252,7 +207,7 @@
    "ends": "限量 200 单，售完即止",
    "url": "https://vpshostingservice.co/aff.php?aff=2463&pid=104",
    "note": "结账手动填码",
-   "verified": "2026-12-27",
+   "verified": "2026-12-28",
    "src": "serverhost.com/lowend-ryzen.php 官方 LowEndTalk 专属页（2026-12-27 13:20 核对）",
    "expires": ""
   },
