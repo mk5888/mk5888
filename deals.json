@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 10:20 (UTC+8)",
+ "updated": "2027-01-01 11:10 (UTC+8)",
  "items": [
   {
    "cat": "VPS",
@@ -224,6 +224,21 @@
    "note": "四档可选（¥50–400/月）；666NY80 循环8折码至 1/3（月付最划算；年付用 year30off 循环7折更省）",
    "verified": "2027-01-01",
    "src": "666clouds.com/shop/232 官方选购页（2026-12-27 有货）",
+   "expires": ""
+  },
+  {
+   "cat": "VPS",
+   "name": "六六云 美国原生IP三网CN2 GIA大带宽 1核1G",
+   "spec": "1C/1G/15G，200Mbps，820G/月",
+   "price": "¥55/月",
+   "orig": "",
+   "code": "666NY80",
+   "region": "美国，三网CN2 GIA精品线路，原生IP（全新IP段，不保证ISP属性），谷歌防送中",
+   "ends": "",
+   "url": "https://666clouds.com/aff.php?aff=3161&pid=193",
+   "note": "CN2 GIA 入门档，666NY80 循环8折后约¥44/月（码至 1/3）；目前暂时缺货，补货即可下单",
+   "verified": "2027-01-01",
+   "src": "666clouds.com/shop/193 官方选购页（2027-01-01：1核1G 暂时缺货）",
    "expires": ""
   },
   {
