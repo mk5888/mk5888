@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 11:10 (UTC+8)",
+ "updated": "2027-01-01 11:15 (UTC+8)",
  "items": [
   {
    "cat": "VPS",
@@ -270,6 +270,21 @@
    "verified": "2027-01-01",
    "src": "666clouds.com/shop/191 官方选购页（2026-12-27 有货）",
    "expires": ""
+  },
+  {
+   "cat": "VPS",
+   "name": "六六云 德国优化线路 年付特价",
+   "spec": "1C/1G/15G SSD，300Mbps，820G/月",
+   "price": "¥249/年",
+   "orig": "",
+   "code": "",
+   "region": "德国法兰克福，优化线路（测试IP 189.24.87.254）",
+   "ends": "2027-01-03 截止",
+   "url": "https://666clouds.com/aff.php?aff=3161&pid=230",
+   "note": "七周年第四弹，限量166台，续费同价，不叠加优惠码",
+   "verified": "2027-01-01",
+   "src": "666clouds.com/shop/230 特价专区（2027-01-01 库存122）",
+   "expires": "2027-01-03"
   },
   {
    "cat": "VPS",
